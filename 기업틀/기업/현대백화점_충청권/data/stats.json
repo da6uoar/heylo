@@ -1,0 +1,1504 @@
+{
+ "period": [
+  "2025-11-11",
+  "2026-11-11"
+ ],
+ "dropped_out_of_period": 0,
+ "unlabeled": [],
+ "all": {
+  "posts": 853,
+  "reels": 138,
+  "cards": 715,
+  "giveaway": {
+   "count": 94,
+   "pct_of_posts": 11,
+   "pct_of_engagement": 44,
+   "in_top10": 9
+  },
+  "eng_median_excl_giveaway": 37,
+  "eng_mean_all": 123.2,
+  "eng_rate_pct": null,
+  "plays_median": 21414.0,
+  "reel_share_median_excl_giveaway": 13.0,
+  "reel_share_median_giveaway": 50,
+  "reel_eng_median_excl_giveaway": 57,
+  "reel_eng_median_giveaway": 282,
+  "shares_per_1k_plays": 0.8337799132976538,
+  "card_reposts_avg": 1.19,
+  "topics_excl_giveaway": [
+   {
+    "topic": "선물 큐레이션",
+    "n": 16,
+    "median": 191.0
+   },
+   {
+    "topic": "가족 나들이",
+    "n": 14,
+    "median": 188.0
+   },
+   {
+    "topic": "스포츠·팬 이벤트",
+    "n": 6,
+    "median": 147.5
+   },
+   {
+    "topic": "맛집·F&B",
+    "n": 8,
+    "median": 134.5
+   },
+   {
+    "topic": "숏폼 예능",
+    "n": 10,
+    "median": 100.5
+   },
+   {
+    "topic": "브랜드 매니저 숏폼",
+    "n": 3,
+    "median": 99
+   },
+   {
+    "topic": "고객 스냅·사연",
+    "n": 7,
+    "median": 93
+   },
+   {
+    "topic": "러닝·축제",
+    "n": 17,
+    "median": 91
+   },
+   {
+    "topic": "전시·문화",
+    "n": 9,
+    "median": 75
+   },
+   {
+    "topic": "전시·공연",
+    "n": 11,
+    "median": 66
+   },
+   {
+    "topic": "매장 혜택",
+    "n": 12,
+    "median": 64.5
+   },
+   {
+    "topic": "캐릭터 IP 팝업",
+    "n": 64,
+    "median": 54.0
+   },
+   {
+    "topic": "이벤트 현장",
+    "n": 13,
+    "median": 53
+   },
+   {
+    "topic": "매장 안내",
+    "n": 12,
+    "median": 52.5
+   },
+   {
+    "topic": "팝업스토어",
+    "n": 10,
+    "median": 51.5
+   },
+   {
+    "topic": "시즌 무드",
+    "n": 44,
+    "median": 48.0
+   },
+   {
+    "topic": "식품 팝업",
+    "n": 85,
+    "median": 47
+   },
+   {
+    "topic": "주간 행사 모음",
+    "n": 7,
+    "median": 46
+   },
+   {
+    "topic": "키즈·문화홀",
+    "n": 40,
+    "median": 43.0
+   },
+   {
+    "topic": "리빙·소품 팝업",
+    "n": 10,
+    "median": 42.0
+   },
+   {
+    "topic": "키즈·체험",
+    "n": 10,
+    "median": 41.5
+   },
+   {
+    "topic": "뷰티 팝업",
+    "n": 3,
+    "median": 39
+   },
+   {
+    "topic": "아트·전시",
+    "n": 4,
+    "median": 38.0
+   },
+   {
+    "topic": "펫프렌들리",
+    "n": 3,
+    "median": 36
+   },
+   {
+    "topic": "쇼핑 큐레이션",
+    "n": 10,
+    "median": 34.0
+   },
+   {
+    "topic": "키즈·육아 팝업",
+    "n": 14,
+    "median": 33.5
+   },
+   {
+    "topic": "신규 입점",
+    "n": 64,
+    "median": 31.0
+   },
+   {
+    "topic": "러닝·클래스",
+    "n": 14,
+    "median": 31.0
+   },
+   {
+    "topic": "클래스·원데이",
+    "n": 19,
+    "median": 29
+   },
+   {
+    "topic": "테크·가전 팝업",
+    "n": 5,
+    "median": 26
+   },
+   {
+    "topic": "리빙·잡화 팝업",
+    "n": 41,
+    "median": 25
+   },
+   {
+    "topic": "세일·특가",
+    "n": 90,
+    "median": 24.5
+   },
+   {
+    "topic": "패션 팝업",
+    "n": 60,
+    "median": 20.0
+   },
+   {
+    "topic": "브랜드 프로모션",
+    "n": 21,
+    "median": 12
+   }
+  ],
+  "segments": [
+   {
+    "seg": "자녀 동반 가족",
+    "n": 223
+   },
+   {
+    "seg": "패션·잡화·뷰티",
+    "n": 182
+   },
+   {
+    "seg": "미식·디저트",
+    "n": 126
+   },
+   {
+    "seg": "캐릭터·팬덤",
+    "n": 77
+   },
+   {
+    "seg": "리빙·취미",
+    "n": 61
+   },
+   {
+    "seg": "기타",
+    "n": 47
+   },
+   {
+    "seg": "지역 방문객 전반",
+    "n": 37
+   },
+   {
+    "seg": "체험·문화·러닝",
+    "n": 34
+   },
+   {
+    "seg": "경품 참여층",
+    "n": 31
+   },
+   {
+    "seg": "선물·시즌 쇼핑",
+    "n": 25
+   },
+   {
+    "seg": "커플·데이트",
+    "n": 10
+   }
+  ],
+  "top_eng_excl_giveaway": [
+   {
+    "i": 767,
+    "code": "DcSUqlWD8UO",
+    "date": "2026-08-21",
+    "type": "post",
+    "eng": 1668,
+    "plays": null,
+    "summary": "[cookierun 협업] 쿠키런 킹덤 특별전 팝업(9.11~10.5, 7층 토파즈홀)"
+   },
+   {
+    "i": 834,
+    "code": "De_chNzE0cB",
+    "date": "2026-10-27",
+    "type": "post",
+    "eng": 1409,
+    "plays": null,
+    "summary": "나가노마켓 팝업 D-3, 10/30 네이버 사전예약 입장 안내(B1)"
+   },
+   {
+    "i": 501,
+    "code": "DSKJBsJERZs",
+    "date": "2025-12-12",
+    "type": "post",
+    "eng": 1275,
+    "plays": null,
+    "summary": "위자드몰 해리포터 팝업 오픈(12.12~28, 1층), 7만원 이상 구매 이벤트"
+   },
+   {
+    "i": 612,
+    "code": "DWv1Wr3zMN5",
+    "date": "2026-04-05",
+    "type": "reel",
+    "eng": 1256,
+    "plays": 192395,
+    "summary": "[italy.towel 협업] 충청점 놀이터 기차 가족 스냅 릴스"
+   },
+   {
+    "i": 327,
+    "code": "DS3o-fwE0Yn",
+    "date": "2025-12-30",
+    "type": "post",
+    "eng": 963,
+    "plays": null,
+    "summary": "2026 새해 인사, 대전점과 함께해요"
+   }
+  ],
+  "top_eng_giveaway": [
+   {
+    "i": 89,
+    "code": "DVf1RySj6i2",
+    "date": "2026-03-05",
+    "type": "reel",
+    "eng": 2878,
+    "plays": 14526,
+    "summary": "GS25 화이트데이 팝업 기념 꾹 누르기 댓글 이벤트, 스타벅스권 20명(3.5~15)"
+   },
+   {
+    "i": 400,
+    "code": "DXdL02fk5_8",
+    "date": "2026-04-23",
+    "type": "post",
+    "eng": 2691,
+    "plays": null,
+    "summary": "ㄷㅎㅇ(대현아) 애칭 팔로우 이벤트 1탄: 스타벅스 증정"
+   },
+   {
+    "i": 128,
+    "code": "DXDJ2HRjSd2",
+    "date": "2026-04-13",
+    "type": "post",
+    "eng": 2581,
+    "plays": null,
+    "summary": "역대급 평일 혜택 A/B 선택 댓글 이벤트, 스타벅스권 20명(4.13~28)"
+   }
+  ],
+  "top_shares_excl_giveaway": [
+   {
+    "i": 60,
+    "code": "DUCn79BjbpP",
+    "date": "2026-01-28",
+    "type": "reel",
+    "sh": 635,
+    "eng": 220,
+    "plays": 49941,
+    "summary": "두쫀모 아저씨 출몰 릴스, 가위바위보 승리 시 증정·1.30 팝업 예고"
+   },
+   {
+    "i": 538,
+    "code": "DUCdG1NjJAS",
+    "date": "2026-01-28",
+    "type": "reel",
+    "sh": 387,
+    "eng": 299,
+    "plays": 156005,
+    "summary": "고디바 베이커리 1F 오픈 릴스, 소라빵·크루아상 소개"
+   },
+   {
+    "i": 121,
+    "code": "DWwALyhPR5k",
+    "date": "2026-04-05",
+    "type": "reel",
+    "sh": 307,
+    "eng": 915,
+    "plays": 82672,
+    "summary": "월·화요일 주차비 0원 AI 제작 릴스(4.6~4.28)"
+   },
+   {
+    "i": 453,
+    "code": "DdYmsBXzHEX",
+    "date": "2026-09-17",
+    "type": "reel",
+    "sh": 283,
+    "eng": 163,
+    "plays": 55896,
+    "summary": "AfterWork LifeStyle 팝업스토어 소개 릴스"
+   },
+   {
+    "i": 612,
+    "code": "DWv1Wr3zMN5",
+    "date": "2026-04-05",
+    "type": "reel",
+    "sh": 233,
+    "eng": 1256,
+    "plays": 192395,
+    "summary": "[italy.towel 협업] 충청점 놀이터 기차 가족 스냅 릴스"
+   }
+  ],
+  "top_reposts_cards": [
+   {
+    "i": 767,
+    "code": "DcSUqlWD8UO",
+    "date": "2026-08-21",
+    "type": "post",
+    "rp": 209,
+    "eng": 1668,
+    "plays": null,
+    "summary": "[cookierun 협업] 쿠키런 킹덤 특별전 팝업(9.11~10.5, 7층 토파즈홀)"
+   },
+   {
+    "i": 834,
+    "code": "De_chNzE0cB",
+    "date": "2026-10-27",
+    "type": "post",
+    "rp": 29,
+    "eng": 1409,
+    "plays": null,
+    "summary": "나가노마켓 팝업 D-3, 10/30 네이버 사전예약 입장 안내(B1)"
+   },
+   {
+    "i": 476,
+    "code": "De0h6JEk3uO",
+    "date": "2026-10-23",
+    "type": "post",
+    "rp": 13,
+    "eng": 324,
+    "plays": null,
+    "summary": "류현진♥배지현 나눔플리마켓 10.25 키즈광장, 미니 팬사인회"
+   },
+   {
+    "i": 501,
+    "code": "DSKJBsJERZs",
+    "date": "2025-12-12",
+    "type": "post",
+    "rp": 11,
+    "eng": 1275,
+    "plays": null,
+    "summary": "위자드몰 해리포터 팝업 오픈(12.12~28, 1층), 7만원 이상 구매 이벤트"
+   },
+   {
+    "i": 791,
+    "code": "DdIksIXknQw",
+    "date": "2026-09-11",
+    "type": "post",
+    "rp": 11,
+    "eng": 112,
+    "plays": null,
+    "summary": "쿠키런 킹덤 '위대한 왕국의 유산' 팝업 시작(9.11~10.5, 7층)"
+   }
+  ],
+  "low_eng_excl_giveaway": [
+   {
+    "i": 673,
+    "code": "DYRUyc9RAmQ",
+    "date": "2026-05-13",
+    "type": "reel",
+    "eng": 6,
+    "plays": 4161,
+    "summary": "비이커(BEAKER) 오픈 예고(5.15), 7% H.Point 증정"
+   },
+   {
+    "i": 694,
+    "code": "DY_0is-kfAp",
+    "date": "2026-05-31",
+    "type": "post",
+    "eng": 6,
+    "plays": null,
+    "summary": "아이스토어 특별 혜택(5.29~6.27, 1F)"
+   },
+   {
+    "i": 720,
+    "code": "DaJlYMsEWgj",
+    "date": "2026-06-29",
+    "type": "post",
+    "eng": 6,
+    "plays": null,
+    "summary": "케이스티파이 썸머 세일(6.29~7.5, 1F), 2개 이상 20% 할인"
+   }
+  ]
+ },
+ "accounts": {
+  "현대프리미엄아울렛 대전점": {
+   "posts": 192,
+   "reels": 58,
+   "cards": 134,
+   "giveaway": {
+    "count": 31,
+    "pct_of_posts": 16,
+    "pct_of_engagement": 55,
+    "in_top10": 9
+   },
+   "eng_median_excl_giveaway": 52,
+   "eng_mean_all": 200.6,
+   "eng_rate_pct": 0.2,
+   "plays_median": 27041.5,
+   "reel_share_median_excl_giveaway": 12,
+   "reel_share_median_giveaway": 172.5,
+   "reel_eng_median_excl_giveaway": 63.0,
+   "reel_eng_median_giveaway": 328.5,
+   "shares_per_1k_plays": 0.4610419548178884,
+   "card_reposts_avg": 0.72,
+   "topics_excl_giveaway": [
+    {
+     "topic": "선물 큐레이션",
+     "n": 16,
+     "median": 191.0
+    },
+    {
+     "topic": "가족 나들이",
+     "n": 14,
+     "median": 188.0
+    },
+    {
+     "topic": "맛집·F&B",
+     "n": 8,
+     "median": 134.5
+    },
+    {
+     "topic": "브랜드 매니저 숏폼",
+     "n": 3,
+     "median": 99
+    },
+    {
+     "topic": "고객 스냅·사연",
+     "n": 7,
+     "median": 93
+    },
+    {
+     "topic": "러닝·축제",
+     "n": 17,
+     "median": 91
+    },
+    {
+     "topic": "전시·공연",
+     "n": 11,
+     "median": 66
+    },
+    {
+     "topic": "시즌 무드",
+     "n": 22,
+     "median": 55.0
+    },
+    {
+     "topic": "팝업스토어",
+     "n": 10,
+     "median": 51.5
+    },
+    {
+     "topic": "신규 입점",
+     "n": 3,
+     "median": 39
+    },
+    {
+     "topic": "펫프렌들리",
+     "n": 3,
+     "median": 36
+    },
+    {
+     "topic": "쇼핑 큐레이션",
+     "n": 10,
+     "median": 34.0
+    },
+    {
+     "topic": "클래스·원데이",
+     "n": 19,
+     "median": 29
+    },
+    {
+     "topic": "세일·특가",
+     "n": 17,
+     "median": 25
+    }
+   ],
+   "segments": [
+    {
+     "seg": "자녀 동반 가족",
+     "n": 74
+    },
+    {
+     "seg": "패션·잡화·뷰티",
+     "n": 23
+    },
+    {
+     "seg": "기타",
+     "n": 20
+    },
+    {
+     "seg": "리빙·취미",
+     "n": 19
+    },
+    {
+     "seg": "체험·문화·러닝",
+     "n": 17
+    },
+    {
+     "seg": "선물·시즌 쇼핑",
+     "n": 17
+    },
+    {
+     "seg": "지역 방문객 전반",
+     "n": 9
+    },
+    {
+     "seg": "미식·디저트",
+     "n": 7
+    },
+    {
+     "seg": "경품 참여층",
+     "n": 3
+    },
+    {
+     "seg": "커플·데이트",
+     "n": 2
+    },
+    {
+     "seg": "캐릭터·팬덤",
+     "n": 1
+    }
+   ],
+   "top_eng_excl_giveaway": [
+    {
+     "i": 327,
+     "code": "DS3o-fwE0Yn",
+     "date": "2025-12-30",
+     "type": "post",
+     "eng": 963,
+     "plays": null,
+     "summary": "2026 새해 인사, 대전점과 함께해요"
+    },
+    {
+     "i": 325,
+     "code": "DSqs7zCk4DN",
+     "date": "2025-12-25",
+     "type": "post",
+     "eng": 692,
+     "plays": null,
+     "summary": "메리 크리스마스 인사, 트리 이미지"
+    },
+    {
+     "i": 344,
+     "code": "DTusHdrE5Xb",
+     "date": "2026-01-20",
+     "type": "post",
+     "eng": 581,
+     "plays": null,
+     "summary": "1월 득템 브랜드 착용기: 뉴발란스·타미힐피거 아우터"
+    },
+    {
+     "i": 329,
+     "code": "DTHEA4ckyLO",
+     "date": "2026-01-05",
+     "type": "post",
+     "eng": 518,
+     "plays": null,
+     "summary": "3층 챔피언1250 놀BTI로 아이 성향별 어트랙션 소개"
+    },
+    {
+     "i": 381,
+     "code": "DVzzwkNk2Tk",
+     "date": "2026-03-13",
+     "type": "post",
+     "eng": 505,
+     "plays": null,
+     "summary": "골프페어 3/13~19: PXG·왁·말본 코디 투표와 할인 정보"
+    }
+   ],
+   "top_eng_giveaway": [
+    {
+     "i": 400,
+     "code": "DXdL02fk5_8",
+     "date": "2026-04-23",
+     "type": "post",
+     "eng": 2691,
+     "plays": null,
+     "summary": "ㄷㅎㅇ(대현아) 애칭 팔로우 이벤트 1탄: 스타벅스 증정"
+    },
+    {
+     "i": 389,
+     "code": "DWf4-cpE2dy",
+     "date": "2026-03-30",
+     "type": "post",
+     "eng": 2483,
+     "plays": null,
+     "summary": "류현진재단 스카이박스 한화 vs KIA 티켓 응모(3.27~4.5)"
+    },
+    {
+     "i": 374,
+     "code": "DVLCjrXE5J_",
+     "date": "2026-02-25",
+     "type": "post",
+     "eng": 1863,
+     "plays": null,
+     "summary": "개강룩 댓글 이벤트: 마리떼 vs 커버낫, 스타벅스 1만원권"
+    }
+   ],
+   "top_shares_excl_giveaway": [
+    {
+     "i": 453,
+     "code": "DdYmsBXzHEX",
+     "date": "2026-09-17",
+     "type": "reel",
+     "sh": 283,
+     "eng": 163,
+     "plays": 55896,
+     "summary": "AfterWork LifeStyle 팝업스토어 소개 릴스"
+    },
+    {
+     "i": 435,
+     "code": "DaRh1qqTrHa",
+     "date": "2026-07-02",
+     "type": "reel",
+     "sh": 141,
+     "eng": 93,
+     "plays": 53823,
+     "summary": "6주년 고객 인터뷰 ④: 키즈 플리마켓 추억의 아이들"
+    },
+    {
+     "i": 309,
+     "code": "DSKDXsYEnaq",
+     "date": "2025-12-12",
+     "type": "reel",
+     "sh": 104,
+     "eng": 198,
+     "plays": 44725,
+     "summary": "제작지원 크리에이터 릴스: 대전 최고 크리스마스 포토존 소개"
+    },
+    {
+     "i": 300,
+     "code": "DRRYfvrEw4e",
+     "date": "2025-11-20",
+     "type": "reel",
+     "sh": 82,
+     "eng": 102,
+     "plays": 132110,
+     "summary": "중부권 최대 크리스마스 포토존: 해리 공방·산타 흰디·실내 포토존"
+    },
+    {
+     "i": 432,
+     "code": "DaCC0X7zqSS",
+     "date": "2026-06-26",
+     "type": "reel",
+     "sh": 72,
+     "eng": 52,
+     "plays": 52344,
+     "summary": "6주년 고객 인터뷰 ①: 딸과의 추억·야구 관람"
+    }
+   ],
+   "top_reposts_cards": [
+    {
+     "i": 476,
+     "code": "De0h6JEk3uO",
+     "date": "2026-10-23",
+     "type": "post",
+     "rp": 13,
+     "eng": 324,
+     "plays": null,
+     "summary": "류현진♥배지현 나눔플리마켓 10.25 키즈광장, 미니 팬사인회"
+    },
+    {
+     "i": 392,
+     "code": "DW5mxfbE_bZ",
+     "date": "2026-04-09",
+     "type": "post",
+     "rp": 8,
+     "eng": 280,
+     "plays": null,
+     "summary": "더클래스 네이버 예약 1차: 센터피스·벚꽃케이크 등 봄 클래스"
+    },
+    {
+     "i": 405,
+     "code": "DXv3VSIk3BQ",
+     "date": "2026-04-30",
+     "type": "post",
+     "rp": 7,
+     "eng": 242,
+     "plays": null,
+     "summary": "오런완 인증 시 커피 2잔 증정, 1층 해피니스 스퀘어 포토존"
+    },
+    {
+     "i": 355,
+     "code": "DUXOoVAE0Nn",
+     "date": "2026-02-05",
+     "type": "post",
+     "rp": 5,
+     "eng": 86,
+     "plays": null,
+     "summary": "캐치티니핑 시즌6 팝업(2.5~2.22)·포토타임·싱어롱 콘서트"
+    },
+    {
+     "i": 407,
+     "code": "DYFGMTBE7HP",
+     "date": "2026-05-08",
+     "type": "post",
+     "rp": 5,
+     "eng": 68,
+     "plays": null,
+     "summary": "런레이브 D-1: 협찬 브랜드 소개(뉴발란스·링티 등)"
+    }
+   ],
+   "low_eng_excl_giveaway": [
+    {
+     "i": 360,
+     "code": "DUhLKsek-ld",
+     "date": "2026-02-09",
+     "type": "post",
+     "eng": 8,
+     "plays": null,
+     "summary": "설 연휴 영업 안내: 2.17 휴점, 2.16·2.18 정상영업"
+    },
+    {
+     "i": 469,
+     "code": "DedyDrwEyXV",
+     "date": "2026-10-14",
+     "type": "post",
+     "eng": 8,
+     "plays": null,
+     "summary": "#광고 한섬 글로벌 패션위크: 해외 브랜드 20% 추가 할인"
+    },
+    {
+     "i": 415,
+     "code": "DYomf7szCrG",
+     "date": "2026-05-22",
+     "type": "reel",
+     "eng": 9,
+     "plays": 3941,
+     "summary": "현대아울렛·커넥트현대 슈퍼위켄드 커밍순 티저"
+    }
+   ]
+  },
+  "커넥트현대 청주": {
+   "posts": 292,
+   "reels": 46,
+   "cards": 246,
+   "giveaway": {
+    "count": 40,
+    "pct_of_posts": 14,
+    "pct_of_engagement": 47,
+    "in_top10": 7
+   },
+   "eng_median_excl_giveaway": 53.5,
+   "eng_mean_all": 135.7,
+   "eng_rate_pct": 0.28,
+   "plays_median": 25800.5,
+   "reel_share_median_excl_giveaway": 24,
+   "reel_share_median_giveaway": 44,
+   "reel_eng_median_excl_giveaway": 73,
+   "reel_eng_median_giveaway": 282,
+   "shares_per_1k_plays": 1.1848341232227488,
+   "card_reposts_avg": 0.84,
+   "topics_excl_giveaway": [
+    {
+     "topic": "스포츠·팬 이벤트",
+     "n": 6,
+     "median": 147.5
+    },
+    {
+     "topic": "숏폼 예능",
+     "n": 10,
+     "median": 100.5
+    },
+    {
+     "topic": "캐릭터 IP 팝업",
+     "n": 24,
+     "median": 94.0
+    },
+    {
+     "topic": "식품 팝업",
+     "n": 44,
+     "median": 85.5
+    },
+    {
+     "topic": "전시·문화",
+     "n": 9,
+     "median": 75
+    },
+    {
+     "topic": "매장 혜택",
+     "n": 12,
+     "median": 64.5
+    },
+    {
+     "topic": "시즌 무드",
+     "n": 13,
+     "median": 60
+    },
+    {
+     "topic": "이벤트 현장",
+     "n": 13,
+     "median": 53
+    },
+    {
+     "topic": "신규 입점",
+     "n": 15,
+     "median": 52
+    },
+    {
+     "topic": "주간 행사 모음",
+     "n": 7,
+     "median": 46
+    },
+    {
+     "topic": "리빙·소품 팝업",
+     "n": 10,
+     "median": 42.0
+    },
+    {
+     "topic": "키즈·체험",
+     "n": 10,
+     "median": 41.5
+    },
+    {
+     "topic": "뷰티 팝업",
+     "n": 3,
+     "median": 39
+    },
+    {
+     "topic": "패션 팝업",
+     "n": 9,
+     "median": 35
+    },
+    {
+     "topic": "세일·특가",
+     "n": 67,
+     "median": 24
+    }
+   ],
+   "segments": [
+    {
+     "seg": "자녀 동반 가족",
+     "n": 68
+    },
+    {
+     "seg": "미식·디저트",
+     "n": 61
+    },
+    {
+     "seg": "패션·잡화·뷰티",
+     "n": 49
+    },
+    {
+     "seg": "캐릭터·팬덤",
+     "n": 31
+    },
+    {
+     "seg": "기타",
+     "n": 24
+    },
+    {
+     "seg": "경품 참여층",
+     "n": 18
+    },
+    {
+     "seg": "지역 방문객 전반",
+     "n": 12
+    },
+    {
+     "seg": "리빙·취미",
+     "n": 11
+    },
+    {
+     "seg": "커플·데이트",
+     "n": 8
+    },
+    {
+     "seg": "체험·문화·러닝",
+     "n": 5
+    },
+    {
+     "seg": "선물·시즌 쇼핑",
+     "n": 5
+    }
+   ],
+   "top_eng_excl_giveaway": [
+    {
+     "i": 121,
+     "code": "DWwALyhPR5k",
+     "date": "2026-04-05",
+     "type": "reel",
+     "eng": 915,
+     "plays": 82672,
+     "summary": "월·화요일 주차비 0원 AI 제작 릴스(4.6~4.28)"
+    },
+    {
+     "i": 61,
+     "code": "DUE-90GjQg5",
+     "date": "2026-01-29",
+     "type": "post",
+     "eng": 884,
+     "plays": null,
+     "summary": "두바이 쫀득모찌 팝업, 두쫀쿠 일 500개 한정(1.30~2.9, GF 로라네방앗간 옆)"
+    },
+    {
+     "i": 201,
+     "code": "DazuS1gD8JL",
+     "date": "2026-07-15",
+     "type": "post",
+     "eng": 688,
+     "plays": null,
+     "summary": "세광고 청룡기 우승 축하, 학생·가족 상품권·뱅크시 티켓 증정(7.15~26)"
+    },
+    {
+     "i": 41,
+     "code": "DScFSFcElBY",
+     "date": "2025-12-19",
+     "type": "post",
+     "eng": 619,
+     "plays": null,
+     "summary": "12월 3주차 간식 팝업 모음: 포동푸딩·연백딸기모찌·율케르 벽돌케이크(GF)"
+    },
+    {
+     "i": 84,
+     "code": "DU9p3rNDeHU",
+     "date": "2026-02-20",
+     "type": "post",
+     "eng": 452,
+     "plays": null,
+     "summary": "충북청주FC 홈 개막전 기념 팝업존 이벤트(2.21~22, 1F 센트럴 그린)"
+    }
+   ],
+   "top_eng_giveaway": [
+    {
+     "i": 89,
+     "code": "DVf1RySj6i2",
+     "date": "2026-03-05",
+     "type": "reel",
+     "eng": 2878,
+     "plays": 14526,
+     "summary": "GS25 화이트데이 팝업 기념 꾹 누르기 댓글 이벤트, 스타벅스권 20명(3.5~15)"
+    },
+    {
+     "i": 128,
+     "code": "DXDJ2HRjSd2",
+     "date": "2026-04-13",
+     "type": "post",
+     "eng": 2581,
+     "plays": null,
+     "summary": "역대급 평일 혜택 A/B 선택 댓글 이벤트, 스타벅스권 20명(4.13~28)"
+    },
+    {
+     "i": 73,
+     "code": "DUb5D9LDNHQ",
+     "date": "2026-02-07",
+     "type": "reel",
+     "eng": 1804,
+     "plays": 14088,
+     "summary": "포춘쿠키 행운 댓글 이벤트, 스타벅스 1만원권 10명(2.7~22)"
+    }
+   ],
+   "top_shares_excl_giveaway": [
+    {
+     "i": 60,
+     "code": "DUCn79BjbpP",
+     "date": "2026-01-28",
+     "type": "reel",
+     "sh": 635,
+     "eng": 220,
+     "plays": 49941,
+     "summary": "두쫀모 아저씨 출몰 릴스, 가위바위보 승리 시 증정·1.30 팝업 예고"
+    },
+    {
+     "i": 121,
+     "code": "DWwALyhPR5k",
+     "date": "2026-04-05",
+     "type": "reel",
+     "sh": 307,
+     "eng": 915,
+     "plays": 82672,
+     "summary": "월·화요일 주차비 0원 AI 제작 릴스(4.6~4.28)"
+    },
+    {
+     "i": 234,
+     "code": "DclIoDwPB1V",
+     "date": "2026-08-28",
+     "type": "reel",
+     "sh": 112,
+     "eng": 103,
+     "plays": 11065,
+     "summary": "짱구 떡잎마을 주민 대축제 팝업 릴스(8.28~9.6, 1층)"
+    },
+    {
+     "i": 216,
+     "code": "DbsWoCePCyo",
+     "date": "2026-08-06",
+     "type": "reel",
+     "sh": 104,
+     "eng": 84,
+     "plays": 16113,
+     "summary": "빵빵로드 리뉴얼 오픈 기념 매장별 이벤트 릴스(8.1~14, GF)"
+    },
+    {
+     "i": 45,
+     "code": "DS6iQrfkrg9",
+     "date": "2025-12-31",
+     "type": "reel",
+     "sh": 96,
+     "eng": 157,
+     "plays": 44881,
+     "summary": "커넥트현대 부산·청주 공동 릴스(캡션 해시태그만)"
+    }
+   ],
+   "top_reposts_cards": [
+    {
+     "i": 61,
+     "code": "DUE-90GjQg5",
+     "date": "2026-01-29",
+     "type": "post",
+     "rp": 10,
+     "eng": 884,
+     "plays": null,
+     "summary": "두바이 쫀득모찌 팝업, 두쫀쿠 일 500개 한정(1.30~2.9, GF 로라네방앗간 옆)"
+    },
+    {
+     "i": 84,
+     "code": "DU9p3rNDeHU",
+     "date": "2026-02-20",
+     "type": "post",
+     "rp": 7,
+     "eng": 452,
+     "plays": null,
+     "summary": "충북청주FC 홈 개막전 기념 팝업존 이벤트(2.21~22, 1F 센트럴 그린)"
+    },
+    {
+     "i": 157,
+     "code": "DYq2Fsbj9u_",
+     "date": "2026-05-23",
+     "type": "post",
+     "rp": 7,
+     "eng": 129,
+     "plays": null,
+     "summary": "민수달×액션 콜라보 가챠, 3만원 구매 시 리유저블백(5.23~31, 3층)"
+    },
+    {
+     "i": 204,
+     "code": "Da4NWm-j4Cm",
+     "date": "2026-07-17",
+     "type": "post",
+     "rp": 7,
+     "eng": 228,
+     "plays": null,
+     "summary": "몽댕 캐릭터 팝업, 신상품·굿즈(7.17~26, 2F)"
+    },
+    {
+     "i": 220,
+     "code": "Db69doVP3o8",
+     "date": "2026-08-12",
+     "type": "post",
+     "rp": 6,
+     "eng": 70,
+     "plays": null,
+     "summary": "월·화요일 무료주차 안내"
+    }
+   ],
+   "low_eng_excl_giveaway": [
+    {
+     "i": 175,
+     "code": "DZebaz4HQCb",
+     "date": "2026-06-12",
+     "type": "post",
+     "eng": 14,
+     "plays": null,
+     "summary": "노스페이스 에디션 식량지원 프로젝트 특가(6.12~17, 1F)"
+    },
+    {
+     "i": 279,
+     "code": "De02Q7NHxNQ",
+     "date": "2026-10-23",
+     "type": "post",
+     "eng": 14,
+     "plays": null,
+     "summary": "데일리룩 특가 1만원~ 최대 70%: 마인드브릿지·커버낫·LEE 등(10.23~11.1)"
+    },
+    {
+     "i": 282,
+     "code": "De3Q7WcNiYr",
+     "date": "2026-10-24",
+     "type": "reel",
+     "eng": 14,
+     "plays": 7177,
+     "summary": "무신사스탠다드 슈퍼세일 최대 80%·구매 금액별 할인(10.23~11.1, 2F)"
+    }
+   ]
+  },
+  "현대백화점 충청점": {
+   "posts": 369,
+   "reels": 34,
+   "cards": 335,
+   "giveaway": {
+    "count": 23,
+    "pct_of_posts": 6,
+    "pct_of_engagement": 25,
+    "in_top10": 6
+   },
+   "eng_median_excl_giveaway": 29.0,
+   "eng_mean_all": 73.0,
+   "eng_rate_pct": 0.11,
+   "plays_median": 5792.0,
+   "reel_share_median_excl_giveaway": 6.5,
+   "reel_share_median_giveaway": 35.5,
+   "reel_eng_median_excl_giveaway": 22.0,
+   "reel_eng_median_giveaway": 388.0,
+   "shares_per_1k_plays": 0.6830124658474168,
+   "card_reposts_avg": 1.59,
+   "topics_excl_giveaway": [
+    {
+     "topic": "매장 안내",
+     "n": 12,
+     "median": 52.5
+    },
+    {
+     "topic": "키즈·문화홀",
+     "n": 40,
+     "median": 43.0
+    },
+    {
+     "topic": "캐릭터 IP 팝업",
+     "n": 40,
+     "median": 40.0
+    },
+    {
+     "topic": "아트·전시",
+     "n": 4,
+     "median": 38.0
+    },
+    {
+     "topic": "시즌 무드",
+     "n": 9,
+     "median": 36
+    },
+    {
+     "topic": "식품 팝업",
+     "n": 41,
+     "median": 34
+    },
+    {
+     "topic": "키즈·육아 팝업",
+     "n": 14,
+     "median": 33.5
+    },
+    {
+     "topic": "러닝·클래스",
+     "n": 14,
+     "median": 31.0
+    },
+    {
+     "topic": "테크·가전 팝업",
+     "n": 5,
+     "median": 26
+    },
+    {
+     "topic": "신규 입점",
+     "n": 46,
+     "median": 25.5
+    },
+    {
+     "topic": "리빙·잡화 팝업",
+     "n": 41,
+     "median": 25
+    },
+    {
+     "topic": "패션 팝업",
+     "n": 51,
+     "median": 19
+    },
+    {
+     "topic": "세일·특가",
+     "n": 6,
+     "median": 18.5
+    },
+    {
+     "topic": "브랜드 프로모션",
+     "n": 21,
+     "median": 12
+    }
+   ],
+   "segments": [
+    {
+     "seg": "패션·잡화·뷰티",
+     "n": 110
+    },
+    {
+     "seg": "자녀 동반 가족",
+     "n": 81
+    },
+    {
+     "seg": "미식·디저트",
+     "n": 58
+    },
+    {
+     "seg": "캐릭터·팬덤",
+     "n": 45
+    },
+    {
+     "seg": "리빙·취미",
+     "n": 31
+    },
+    {
+     "seg": "지역 방문객 전반",
+     "n": 16
+    },
+    {
+     "seg": "체험·문화·러닝",
+     "n": 12
+    },
+    {
+     "seg": "경품 참여층",
+     "n": 10
+    },
+    {
+     "seg": "기타",
+     "n": 3
+    },
+    {
+     "seg": "선물·시즌 쇼핑",
+     "n": 3
+    }
+   ],
+   "top_eng_excl_giveaway": [
+    {
+     "i": 767,
+     "code": "DcSUqlWD8UO",
+     "date": "2026-08-21",
+     "type": "post",
+     "eng": 1668,
+     "plays": null,
+     "summary": "[cookierun 협업] 쿠키런 킹덤 특별전 팝업(9.11~10.5, 7층 토파즈홀)"
+    },
+    {
+     "i": 834,
+     "code": "De_chNzE0cB",
+     "date": "2026-10-27",
+     "type": "post",
+     "eng": 1409,
+     "plays": null,
+     "summary": "나가노마켓 팝업 D-3, 10/30 네이버 사전예약 입장 안내(B1)"
+    },
+    {
+     "i": 501,
+     "code": "DSKJBsJERZs",
+     "date": "2025-12-12",
+     "type": "post",
+     "eng": 1275,
+     "plays": null,
+     "summary": "위자드몰 해리포터 팝업 오픈(12.12~28, 1층), 7만원 이상 구매 이벤트"
+    },
+    {
+     "i": 612,
+     "code": "DWv1Wr3zMN5",
+     "date": "2026-04-05",
+     "type": "reel",
+     "eng": 1256,
+     "plays": 192395,
+     "summary": "[italy.towel 협업] 충청점 놀이터 기차 가족 스냅 릴스"
+    },
+    {
+     "i": 651,
+     "code": "DXx3dpFEZm4",
+     "date": "2026-05-01",
+     "type": "post",
+     "eng": 363,
+     "plays": null,
+     "summary": "3층 쁘띠가든 쥬라기 가든(5.1~), 인증 시 카페 H 음료 증정"
+    }
+   ],
+   "top_eng_giveaway": [
+    {
+     "i": 586,
+     "code": "DWDWav_EWT2",
+     "date": "2026-03-19",
+     "type": "post",
+     "eng": 1675,
+     "plays": null,
+     "summary": "1층 신규 브랜드 초성퀴즈(3.20~31), 상품권 3만원 10명"
+    },
+    {
+     "i": 568,
+     "code": "DVaw6thEbFm",
+     "date": "2026-03-03",
+     "type": "post",
+     "eng": 1356,
+     "plays": null,
+     "summary": "리뉴얼 그랜드오픈 초성퀴즈(3.3~15), 상품권 3만원 10명"
+    },
+    {
+     "i": 513,
+     "code": "DTAHw_xkUpR",
+     "date": "2026-01-02",
+     "type": "reel",
+     "eng": 968,
+     "plays": 21829,
+     "summary": "신년 팔로우 이벤트(1.2~15), 상품권 2만원 26명 추첨"
+    }
+   ],
+   "top_shares_excl_giveaway": [
+    {
+     "i": 538,
+     "code": "DUCdG1NjJAS",
+     "date": "2026-01-28",
+     "type": "reel",
+     "sh": 387,
+     "eng": 299,
+     "plays": 156005,
+     "summary": "고디바 베이커리 1F 오픈 릴스, 소라빵·크루아상 소개"
+    },
+    {
+     "i": 612,
+     "code": "DWv1Wr3zMN5",
+     "date": "2026-04-05",
+     "type": "reel",
+     "sh": 233,
+     "eng": 1256,
+     "plays": 192395,
+     "summary": "[italy.towel 협업] 충청점 놀이터 기차 가족 스냅 릴스"
+    },
+    {
+     "i": 602,
+     "code": "DWoShiPkwQt",
+     "date": "2026-04-02",
+     "type": "reel",
+     "sh": 81,
+     "eng": 193,
+     "plays": 25006,
+     "summary": "[italy.towel 협업] 데우스 B1 고객 스냅 릴스, 봄옷 쇼핑 제안"
+    },
+    {
+     "i": 521,
+     "code": "DTUWqoUEb1c",
+     "date": "2026-01-10",
+     "type": "reel",
+     "sh": 42,
+     "eng": 124,
+     "plays": 15514,
+     "summary": "뱀부랩 3D프린터 체험 팝업 릴스(1.9~22, 1F 오픈스튜디오)"
+    },
+    {
+     "i": 687,
+     "code": "DY3zqYHxgkY",
+     "date": "2026-05-28",
+     "type": "reel",
+     "sh": 38,
+     "eng": 48,
+     "plays": 7456,
+     "summary": "헬로키티&압소바 팝업 예고(6.5~18, 3F)"
+    }
+   ],
+   "top_reposts_cards": [
+    {
+     "i": 767,
+     "code": "DcSUqlWD8UO",
+     "date": "2026-08-21",
+     "type": "post",
+     "rp": 209,
+     "eng": 1668,
+     "plays": null,
+     "summary": "[cookierun 협업] 쿠키런 킹덤 특별전 팝업(9.11~10.5, 7층 토파즈홀)"
+    },
+    {
+     "i": 834,
+     "code": "De_chNzE0cB",
+     "date": "2026-10-27",
+     "type": "post",
+     "rp": 29,
+     "eng": 1409,
+     "plays": null,
+     "summary": "나가노마켓 팝업 D-3, 10/30 네이버 사전예약 입장 안내(B1)"
+    },
+    {
+     "i": 501,
+     "code": "DSKJBsJERZs",
+     "date": "2025-12-12",
+     "type": "post",
+     "rp": 11,
+     "eng": 1275,
+     "plays": null,
+     "summary": "위자드몰 해리포터 팝업 오픈(12.12~28, 1층), 7만원 이상 구매 이벤트"
+    },
+    {
+     "i": 791,
+     "code": "DdIksIXknQw",
+     "date": "2026-09-11",
+     "type": "post",
+     "rp": 11,
+     "eng": 112,
+     "plays": null,
+     "summary": "쿠키런 킹덤 '위대한 왕국의 유산' 팝업 시작(9.11~10.5, 7층)"
+    },
+    {
+     "i": 651,
+     "code": "DXx3dpFEZm4",
+     "date": "2026-05-01",
+     "type": "post",
+     "rp": 7,
+     "eng": 363,
+     "plays": null,
+     "summary": "3층 쁘띠가든 쥬라기 가든(5.1~), 인증 시 카페 H 음료 증정"
+    }
+   ],
+   "low_eng_excl_giveaway": [
+    {
+     "i": 673,
+     "code": "DYRUyc9RAmQ",
+     "date": "2026-05-13",
+     "type": "reel",
+     "eng": 6,
+     "plays": 4161,
+     "summary": "비이커(BEAKER) 오픈 예고(5.15), 7% H.Point 증정"
+    },
+    {
+     "i": 694,
+     "code": "DY_0is-kfAp",
+     "date": "2026-05-31",
+     "type": "post",
+     "eng": 6,
+     "plays": null,
+     "summary": "아이스토어 특별 혜택(5.29~6.27, 1F)"
+    },
+    {
+     "i": 720,
+     "code": "DaJlYMsEWgj",
+     "date": "2026-06-29",
+     "type": "post",
+     "eng": 6,
+     "plays": null,
+     "summary": "케이스티파이 썸머 세일(6.29~7.5, 1F), 2개 이상 20% 할인"
+    }
+   ]
+  }
+ },
+ "note": "i 는 build 후 페이지의 게시물 번호. insights.json 의 ex 에는 i 또는 code 를 쓴다. 숫자는 이 파일에 있는 것만 인용."
+}

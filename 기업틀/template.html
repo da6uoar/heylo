@@ -1,0 +1,656 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>/*__DATA__*/</script><script>/*__HQ__*/</script></head><body><title>{{TITLE}}</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* Layout: a store-by-store ledger. One tab per store, a written profile on top, then reels and card news as readable entries. */
+:root{
+  --paper:#F2F4F3; --sheet:#FFFFFF; --ink:#191F28; --ink-2:#4E5968; --ink-3:#8B95A1; --rule:#E5E8EB; --accent:#2E7D57; --tag:#F2F4F3; --soft:#E5E8EB; --g:#41B284; --gl:#E6F5EE;
+  {{ACCT_VARS}}
+  --a1:#41B284; --a2:#41B284; --a3:#41B284;
+  --f-display:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;
+  --f-body:"Pretendard Variable",Pretendard,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --f-mono:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#131A17;--sheet:#1B2420;--ink:#E6F0EB;--ink-2:#b6ccb5;--ink-3:#7da490;--rule:#2C3A34;--accent:#94d4bc;--tag:#24302B;{{ACCT_VARS_DARK}}--a1:#aed09c;--a2:#94d4bc;--a3:#78b8a3;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#131A17;--sheet:#1B2420;--ink:#E6F0EB;--ink-2:#b6ccb5;--ink-3:#7da490;--rule:#2C3A34;--accent:#94d4bc;--tag:#24302B;{{ACCT_VARS_DARK}}--a1:#aed09c;--a2:#94d4bc;--a3:#78b8a3;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.k{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.mast{padding-block:28px 20px;border-bottom:2px solid var(--ink)}
+.mast-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mast h1{font-family:var(--f-display);font-weight:400;font-size:clamp(26px,5vw,64px);line-height:1;white-space:nowrap;letter-spacing:-.02em;margin:16px 0 0}
+.mast h1 b{color:var(--accent);font-weight:400}
+.mast h1 small{display:block;font-family:var(--f-body);font-weight:900;font-size:.38em;letter-spacing:-.03em;line-height:1.2;margin-top:.3em}
+.mast p{margin:16px 0 0;color:var(--ink-2);max-width:none}
+.lede span{white-space:nowrap}@media (max-width:640px){.lede span{white-space:normal}.lede br{display:none}}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+.tabs-in{display:flex;gap:6px;flex-wrap:wrap;padding-block:12px}
+.tab{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1.5px solid var(--ink);border-radius:999px;font-weight:700;font-size:14px}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--paper)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tab small{font-family:var(--f-mono);font-size:11px;opacity:.7;font-weight:500}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+{{ACCT_CLASSES}}
+@media (max-width:640px){.tabs{position:static}}
+.profile{padding-block:26px 8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media (max-width:760px){.profile{grid-template-columns:1fr}}
+.profile h2{margin:0 0 6px;font-size:28px;font-weight:900;letter-spacing:-.03em}
+.profile h4{margin:14px 0 4px;font-family:var(--f-mono);font-size:10.5px;font-weight:500;letter-spacing:.1em;color:var(--ink-3)}
+.profile p{margin:0}
+.nums{display:flex;gap:22px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.nums div{border-top:2px solid var(--ink);padding-top:5px;min-width:92px}
+.nums b{display:block;font-family:var(--f-display);font-weight:400;font-size:26px;line-height:1.1}
+.nums span{font-size:12px;color:var(--ink-2)}
+.split{display:flex;height:8px;margin-top:14px}
+.split span{display:block;height:100%}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--ink-2);margin-top:6px}
+.persona{background:var(--sheet);padding:16px 18px;align-self:start}
+.persona ul{margin:6px 0 0;padding-left:1.1em;display:grid;gap:6px}
+.sec{padding-block:26px 4px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.sec-h h3{margin:0;font-size:20px;font-weight:900;letter-spacing:-.02em}
+.sort{display:inline-flex;gap:4px}
+.sort button{all:unset;cursor:pointer;font-size:12.5px;padding:3px 10px;border:1px solid var(--rule);border-radius:999px;background:var(--sheet)}
+.sort button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sort button:focus-visible{outline:2px solid var(--accent)}
+.entry{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule);align-items:start}
+.entry img{width:76px;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--tag)}
+.entry h5{margin:0;font-size:15.5px;line-height:1.45;font-weight:700}
+.entry h5 a{text-decoration:none}
+.entry h5 a:hover{text-decoration:underline}
+.entry .who{margin:4px 0 0;font-size:14px;color:var(--ink-2)}
+.entry .who b{font-weight:500;color:var(--ink)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{font-family:var(--f-mono);font-size:10.5px;padding:2px 7px;background:var(--tag);color:var(--ink-2)}
+.chip.s{background:var(--ink);color:var(--paper)}
+.num{text-align:right;font-family:var(--f-mono);font-size:12px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.num b{display:block;font-size:15px;color:var(--ink);font-weight:500}
+@media (max-width:560px){.entry{grid-template-columns:60px minmax(0,1fr)}.entry img{width:60px}.num{grid-column:2;text-align:left}.num b{display:inline;margin-right:6px}}
+.more{all:unset;cursor:pointer;display:block;margin:14px 0 0;font-size:13px;font-weight:700;border-bottom:1.5px solid var(--ink);width:max-content}
+.more:focus-visible{outline:2px solid var(--accent)}
+.notes{border-top:2px solid var(--ink);margin-top:48px;padding-block:6px 40px}
+.notes summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;padding-block:14px;font-weight:800;font-size:17px}
+.notes summary::-webkit-details-marker{display:none}
+.notes summary::after{content:"+";font-family:var(--f-mono);font-weight:400}
+.notes[open] summary::after{content:"–"}
+.notes ol{margin:0;padding-left:1.3em;display:grid;gap:8px;max-width:78ch;color:var(--ink-2);font-size:14px}
+.loading{padding:60px 0;color:var(--ink-3);font-family:var(--f-mono);font-size:12px}
+
+.slist{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px 18px;padding-block:16px 6px}
+.scard{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:9px;min-width:0}
+.scard:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.cov{position:relative;display:flex;gap:4px;aspect-ratio:3/2;max-width:100%;overflow:hidden;background:var(--tag)}
+.cov img{flex:1;min-width:0;height:100%;object-fit:cover;display:block}
+.cov .n{position:absolute;top:8px;left:8px;font-family:var(--f-mono);font-size:10.5px;background:#527865;color:#FFFFFF;padding:3px 7px}
+.scard h4{margin:0;font-size:17px;line-height:1.3;font-weight:900;letter-spacing:-.02em}
+.scard p{margin:0;font-size:13.5px;color:var(--ink-2)}
+.smeta{display:flex;gap:12px;flex-wrap:wrap;font-family:var(--f-mono);font-size:11.5px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.smeta b{color:var(--ink);font-weight:500}
+.go{font-size:13px;font-weight:700;border-bottom:1.5px solid var(--ink);align-self:flex-start}
+.scard:hover .go{color:var(--accent);border-color:var(--accent)}
+.empty-s{padding:14px 0;color:var(--ink-2);font-size:14px}
+button.chip.s{all:unset;cursor:pointer;font-family:var(--f-mono);font-size:10.5px;padding:2px 7px;background:var(--ink);color:var(--paper)}
+button.chip.s:focus-visible{outline:2px solid var(--accent)}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(10,10,14,.55);overflow:auto;padding:12px max(12px,env(safe-area-inset-right,0px)) 12px max(12px,env(safe-area-inset-left,0px))}
+.sheet{background:var(--sheet);max-width:1080px;margin:12px auto;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.sh-head{padding:24px 24px 20px;border-bottom:2px solid var(--ink);position:relative}
+.sh-head h2{margin:6px 60px 8px 0;font-size:clamp(24px,3.8vw,36px);line-height:1.15;font-weight:900;letter-spacing:-.03em;text-wrap:balance}
+.sh-head p{margin:0;color:var(--ink-2);max-width:70ch}
+.figs{display:flex;gap:22px;flex-wrap:wrap;margin-top:14px;font-variant-numeric:tabular-nums}
+.figs div{border-top:2px solid var(--ink);padding-top:5px;min-width:96px}
+.figs b{display:block;font-family:var(--f-display);font-weight:400;font-size:24px;line-height:1.1}
+.figs span{font-size:12px;color:var(--ink-2)}
+.x{all:unset;cursor:pointer;position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:20px}
+.x:focus-visible{outline:3px solid var(--accent)}
+.ssec{padding:22px 24px;border-bottom:1px solid var(--rule)}
+.fig{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:14px}.fig span{font-size:12.5px;color:var(--ink-2);flex:1;min-width:200px}
+.pv{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 12px}.pv[hidden]{display:none}.pvsheet{background:var(--bg,#fff);color:var(--ink,#111);border-radius:14px;max-width:980px;width:100%;padding:18px 18px 14px;position:relative}.pvsheet h3{margin:0 0 4px;font-size:18px}.pvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:12px}.pvc{border:1px solid var(--line,#ddd);border-radius:10px;padding:8px;font-size:12.5px;line-height:1.45;display:flex;flex-direction:column;gap:6px}.pvc img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:6px;background:#eee}.pvc .sh{background:rgba(127,127,127,.1);border-radius:6px;padding:6px 8px}.pvc .sh b{display:block;font-size:11.5px;color:var(--ink-2)}.pvc .tx{color:var(--ink-2)}.pvfoot{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}.pvfoot .ccmsg{margin:0;flex:1;min-width:220px}.pvc .figbtn[disabled],.figbtn[disabled]{opacity:.55;cursor:wait}
+.capbox{margin-top:10px;padding:12px 14px;border:1px dashed var(--line,#ccc);border-radius:10px;font-size:13px;line-height:1.5}.capbox h4{margin:0 0 6px;font-size:14px}.capbox details{margin:6px 0}.capbox summary{cursor:pointer;color:var(--ink-2)}.capbox ul{margin:6px 0 0;padding-left:18px}.capbox textarea{width:100%;min-height:180px;margin-top:8px;font:inherit;font-size:13px;padding:8px;border-radius:8px;border:1px solid var(--line,#ccc);box-sizing:border-box;background:transparent;color:inherit}
+.ccbox{margin-top:10px;padding:12px 14px;border:1px dashed var(--line,#ccc);border-radius:10px;font-size:13px}.ccbox select{font:inherit;font-size:13px;padding:6px 8px;border-radius:6px;border:1px solid var(--line,#ccc);max-width:100%}.mkbox input{font:inherit;font-size:14px;padding:8px 10px;border-radius:8px;border:1px solid var(--line,#ccc);flex:1;min-width:220px;background:transparent;color:inherit}.ccrow{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}.ccmsg{margin-top:8px;color:var(--ink-2);line-height:1.5}.ccmsg code,.cobox code{background:rgba(127,127,127,.14);padding:1px 5px;border-radius:4px}.ccmsg img{display:block;max-width:100%;margin-top:8px;border-radius:6px}
+.cobtn{font:inherit;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;margin-left:8px}.cobox{display:grid;gap:14px}.cobox ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.cobox li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:10px 12px;border:1px solid var(--line,#ddd);border-radius:8px}.cobox li a{font-weight:700}.cobox form{display:flex;flex-wrap:wrap;gap:8px}.cobox input{font:inherit;padding:8px 10px;border-radius:6px;border:1px solid var(--line,#ccc);min-width:160px;flex:1}
+.figbtn{font:inherit;font-weight:700;font-size:13px;padding:9px 14px;border-radius:8px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}.figbtn:hover{background:rgba(127,127,127,.12)}
+.figta{width:100%;height:80px;font:11px ui-monospace,Menlo,monospace}
+.ssec>h3{margin:0 0 14px;font-family:var(--f-mono);font-size:11px;font-weight:500;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase}
+@media (max-width:640px){.ssec,.sh-head{padding-left:16px;padding-right:16px}}
+.td{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:24px;align-items:start;padding-block:18px;border-top:1px dashed var(--rule)}
+.td:first-of-type{border-top:0;padding-top:0}
+@media (max-width:760px){.td{grid-template-columns:1fr}}
+.shot{position:relative;width:100%;max-width:100%}
+.shot img{display:block;width:100%;height:auto;max-width:100%}
+.shot-l{font-weight:800;font-size:14px;margin:0 0 8px}
+.pin{all:unset;cursor:pointer;position:absolute;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:#2E7D57;color:#FFFFFF;font:700 12px/24px var(--f-mono);text-align:center;box-shadow:0 0 0 2px #FFFFFF,0 2px 6px rgba(0,0,0,.4)}
+.pin:focus-visible,.pin.on{outline:3px solid #41B284;outline-offset:1px}
+ol.lgd{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+ol.lgd li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:8px;cursor:pointer}
+ol.lgd li.on{background:var(--tag)}
+ol.lgd .no{width:24px;height:24px;border-radius:50%;background:#2E7D57;color:#FFFFFF;font:700 12px/24px var(--f-mono);text-align:center}
+ol.lgd b{display:block;font-size:14.5px}
+ol.lgd span{font-size:14px;color:var(--ink-2)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font-family:var(--f-mono);font-size:10.5px;font-weight:500;color:var(--ink-3);letter-spacing:.08em}
+.tbl{overflow-x:auto}
+.sws{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.sw{all:unset;cursor:pointer;display:grid;gap:6px}
+.sw i{display:block;height:56px;box-shadow:inset 0 0 0 1px rgba(128,128,128,.35)}
+.sw b{font-family:var(--f-mono);font-size:13px;font-weight:500}
+.sw span{font-size:12.5px;color:var(--ink-2)}
+.sw:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+ol.steps{margin:0;padding-left:1.4em;display:grid;gap:8px}
+.mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:12px}
+.mem a{display:grid;gap:4px;text-decoration:none;font-size:11px;color:var(--ink-2);font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.mem img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--tag)}
+.brief{padding-block:26px 30px;border-bottom:2px solid var(--ink)}
+.brief-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.brief-h h2{margin:0;font-size:22px;font-weight:900;letter-spacing:-.03em}
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+@media (max-width:860px){.finds{grid-template-columns:1fr}}
+.find{background:var(--sheet);padding:18px 18px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.find .no{font-family:var(--f-mono);font-size:11px;color:var(--accent);letter-spacing:.08em}
+.find h3{margin:0;font-size:17px;line-height:1.35;font-weight:900;letter-spacing:-.02em}
+.find .big{font-family:var(--f-display);font-size:34px;line-height:1.05;margin-top:6px;font-variant-numeric:tabular-nums}
+.find .bl{font-size:12.5px;color:var(--ink-2)}
+.sub-h{margin:0;font-size:17px;font-weight:900;letter-spacing:-.02em}
+.find.sf{border-top:3px solid var(--accent)}
+.num .shr{color:var(--accent)}
+.qref{margin-top:auto;padding-top:12px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-family:var(--f-mono);font-size:11px;color:var(--ink-2)}
+.qref a{border:1px solid currentColor;padding:1px 7px;border-radius:99px;text-decoration:none;color:var(--accent)}
+.prop .qref,.prop .qref a{color:inherit}
+.ivs{display:grid;gap:10px}
+mark.cw{background:#c6ecce;color:#111;padding:0 .15em;border-radius:3px}
+.hooktbl td,.hooktbl th{font-size:13px}
+.ttl{border:1px solid var(--rule);background:var(--sheet);padding:14px 16px;margin:0 0 10px}
+.ttl h4{margin:0 0 8px;font-size:19px;line-height:1.35;letter-spacing:-.02em}
+.ttl .hc{display:flex;flex-wrap:wrap;gap:6px}.ttl .hc span{font-size:12px;border:1px solid var(--rule);padding:2px 8px;border-radius:99px;color:var(--ink-2)}.ttl .hc b{color:var(--ink)}
+.made-h{margin:16px 0 8px;font-size:14px;font-weight:700}
+.pbtns{display:flex;flex-wrap:wrap;gap:10px}
+.pbtn{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;background:var(--sheet);border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:6px;padding:9px 14px}
+.pbtn .k{grid-column:1}.pbtn b{grid-column:1;font-size:15px;font-weight:800;letter-spacing:-.02em}
+.pbtn i{grid-column:2;grid-row:1/3;font-style:normal;font-size:20px;line-height:1;font-weight:300;transition:transform .2s}
+.pbtn[aria-expanded="true"]{border-top-color:var(--accent)}.pbtn[aria-expanded="true"] i{transform:rotate(45deg)}
+.pbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pbtn:hover{border-color:var(--ink-3)}
+.panel{margin-top:18px}
+.phint{margin:0 0 12px}
+.exs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+.exs a{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);min-width:0}
+.exs img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--tag);display:block}
+.exs span{font-size:11px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.exs em{font-style:normal;font-family:var(--f-mono);font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.exs a:hover img{outline:2px solid var(--accent)}
+.find .idea{margin-top:auto;padding-top:12px;border-top:1px dashed var(--rule);font-size:13.5px;line-height:1.6;color:var(--ink)}
+.find .idea b{display:block;font-size:11px;letter-spacing:.06em;color:var(--accent);margin-bottom:2px}
+.iv{background:var(--sheet);border:1px solid var(--rule,rgba(128,128,128,.25));border-radius:4px}
+.iv summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:16px 18px;align-items:baseline}
+.iv summary::-webkit-details-marker{display:none}
+.iv .qn{font-family:var(--f-mono);font-size:13px;color:var(--accent);font-weight:600}
+.iv .qt{font-weight:800;font-size:16px;letter-spacing:-.02em}
+.iv .qu{grid-column:2;display:flex;gap:6px;flex-wrap:wrap}
+.iv .qu em{font-style:normal;font-family:var(--f-mono);font-size:11px;color:var(--ink-2);background:var(--tag);padding:1px 6px;border-radius:3px}
+.iv[open] summary{border-bottom:1px solid var(--rule,rgba(128,128,128,.25))}
+.iv-b{padding:14px 18px 18px;display:grid;gap:12px;max-width:820px}
+.iv-b b{display:block;font-size:12px;color:var(--ink-2);margin-bottom:3px;font-weight:600}
+.iv-b p{margin:0;line-height:1.7}
+.iv .why{font-size:13px;color:var(--ink-2)}
+.iv .ans{border-left:3px solid var(--accent);padding-left:12px}
+.iv .fu{background:var(--tag);padding:10px 12px;border-radius:4px}
+.find p{margin:6px 0 0;font-size:14px;color:var(--ink-2)}
+.prop{margin-top:14px;background:var(--accent);color:var(--paper);padding:20px 20px 18px}
+.prop .no{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;opacity:.7}
+.prop h3{margin:6px 0 8px;font-size:19px;font-weight:900;letter-spacing:-.02em}
+.prop p{margin:0;font-size:14.5px;opacity:.88;max-width:84ch}
+.kpis{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.kpis span{font-family:var(--f-mono);font-size:11px;padding:3px 8px;border:1px solid currentColor;opacity:.85}
+.read{background:var(--sheet);margin-top:22px;padding:20px 20px 18px;border-left:4px solid var(--accent)}
+.read h3{margin:0 0 10px;font-size:18px;font-weight:900;letter-spacing:-.02em}
+.read ol{margin:0;padding-left:1.3em;display:grid;gap:8px;font-size:14.5px}
+.roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+@media (max-width:700px){.roles{grid-template-columns:1fr}}
+.role{border-top:2px solid var(--ink);padding-top:8px;font-size:14px;color:var(--ink-2)}
+.role b{display:block;color:var(--ink);font-size:13px;margin-bottom:2px}
+.bars{display:grid;gap:7px;margin-top:8px}
+.bar{display:grid;grid-template-columns:minmax(0,118px) minmax(0,1fr) 38px;gap:8px;align-items:center;font-size:13px}
+.bar i{display:block;height:8px;background:var(--tag);position:relative}
+.bar i span{position:absolute;inset:0 auto 0 0;display:block}
+.bar em{font-style:normal;font-family:var(--f-mono);font-size:11.5px;color:var(--ink-2);text-align:right;font-variant-numeric:tabular-nums}
+.sub{font-size:12px;color:var(--ink-3);margin-top:8px}
+.chip.g{background:#d2dec7;color:#4A5A3A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip.g{background:#4A2A12;color:#FFC79A}}
+:root[data-theme="dark"] .chip.g{background:#4A2A12;color:#FFC79A}
+.ctrls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:8px 14px;font-size:13px;z-index:60}
+
+/* 토스식 정리 */
+body{font-size:16px;line-height:1.65;letter-spacing:-.01em}
+.k,th,.chip,.smeta,.num,.exs em,.figs span,.nums span,.qref,.kpis span,.sw b,.mem a,.cov .n,.iv .qn,.iv .qu em,.find .no,.prop .no,.ssec>h3,.profile h4,.tab small{font-family:var(--f-body)!important;text-transform:none!important;letter-spacing:0!important}
+.k{font-size:13px;color:var(--ink-3);font-weight:600}
+.mast{border:0;padding-block:48px 28px}
+.mast h1{font-size:clamp(26px,4.6vw,56px)!important;white-space:nowrap;line-height:1.15!important;letter-spacing:-.03em!important;color:var(--ink)}
+.mast h1 b{color:var(--g)!important}
+.mast h1 small{white-space:normal;color:var(--ink-2);font-size:.42em;font-weight:700;margin-top:.5em}
+.mast p{font-size:16px;color:var(--ink-2);line-height:1.75}
+.brief{border:0;padding-block:0 8px}
+.tab-sum small{opacity:.6}
+.pbtn{border:0;border-radius:14px;background:var(--sheet);padding:12px 18px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.pbtn .k{font-size:13px}.pbtn b{font-size:16px}
+.pbtn[aria-expanded="true"]{background:var(--gl)}
+.finds{gap:16px}
+.find{border:0;border-radius:20px;padding:24px;gap:8px}
+.find .no{font-size:13px;color:var(--accent);font-weight:700}
+.find h3{font-size:18px;line-height:1.4}
+.find .big{font-size:36px;font-weight:800;color:var(--ink)}
+.find .bl{font-size:13px;color:var(--ink-3)}
+.find p{font-size:15px;color:var(--ink-2)}
+.find .idea{border:0;background:var(--tag);border-radius:12px;padding:12px 14px;font-size:14px}
+.find .idea b{font-size:13px;color:var(--accent)}
+.prop{background:var(--sheet);color:var(--ink);border-radius:20px;padding:24px}
+.prop .no{color:var(--accent);opacity:1;font-size:13px;font-weight:700}
+.prop p{opacity:1;color:var(--ink-2)}
+.kpis span{border:0;background:var(--gl);color:var(--accent);border-radius:99px;padding:4px 10px;font-size:13px;opacity:1}
+.tabs{background:var(--paper);border:0}
+.tabs-in{gap:8px;padding-block:14px}
+.tab{border:0;background:var(--sheet);color:var(--ink-2);border-radius:12px;padding:10px 16px;font-size:15px;font-weight:700}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.tab .dot{display:none}.tab small{font-size:13px;opacity:.6}
+.profile{background:var(--sheet);border-radius:20px;padding:28px;margin-top:20px;gap:32px}
+.profile h2{font-size:26px;letter-spacing:-.03em}
+.profile>div>.k .dot{display:none}
+.profile h4{font-size:13px;color:var(--ink-3);font-weight:700;margin:20px 0 6px}
+.nums{gap:12px;margin-top:16px}
+.nums div{border:0;background:var(--tag);border-radius:14px;padding:14px 16px;min-width:0;flex:1}
+.nums b{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.nums span{font-size:13px;color:var(--ink-3)}
+.split{height:10px;border-radius:99px;overflow:hidden;margin-top:18px;background:var(--tag)}
+.legend{font-size:13px;color:var(--ink-3)}
+.sub{font-size:13px;color:var(--ink-3)}
+.persona{background:var(--tag);border-radius:16px;padding:20px}
+.persona ul{list-style:none;padding:0;gap:4px;font-size:15px}
+.bar{font-size:14px;grid-template-columns:minmax(0,120px) minmax(0,1fr) 40px}
+.bar i{height:10px;border-radius:99px;background:#fff;overflow:hidden}
+.bar i span{border-radius:99px}
+.bar em{font-size:13px}
+.read{background:var(--sheet);border:0;border-radius:20px;padding:28px;margin-top:16px}
+.read h3{font-size:20px}
+.read ol{font-size:16px;gap:10px;color:var(--ink-2)}
+.roles{gap:12px;margin-top:20px}
+.role{border:0;background:var(--gl);border-radius:14px;padding:16px;font-size:15px;color:var(--ink-2)}
+.role b{font-size:13px;color:var(--accent)}
+.sec{padding-block:40px 4px}
+.sec-h{border:0;padding-bottom:4px}
+.sec-h h3{font-size:22px;letter-spacing:-.03em}
+.sort{gap:6px}
+.sort button{border:0;background:var(--sheet);border-radius:10px;padding:6px 12px;font-size:13px;color:var(--ink-2)}
+.sort button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.entry{border:0;background:var(--sheet);border-radius:16px;padding:16px;margin-top:10px;gap:16px}
+.entry img{border-radius:10px}
+.entry h5{font-size:16px}
+.entry .who{font-size:14px;color:var(--ink-3)}
+.chip{font-size:12px;border-radius:8px;padding:3px 8px;background:var(--tag);color:var(--ink-2)}
+.chip.g{background:var(--tag);color:var(--ink-3)}
+.chip.s,button.chip.s{background:var(--gl)!important;color:var(--accent)!important;font-family:var(--f-body)!important;font-size:12px!important;border-radius:8px!important;padding:3px 8px!important}
+.num{font-size:13px;color:var(--ink-3)}.num b{font-size:18px;font-weight:800}
+.more{border:0;background:var(--sheet);border-radius:12px;padding:10px 16px;font-size:14px;margin-top:12px}
+.slist{gap:20px}
+.scard{background:var(--sheet);border-radius:20px;padding:12px 12px 18px;gap:10px}
+.cov{border-radius:12px}
+.cov .n{background:rgba(25,31,40,.72)!important;border-radius:6px;font-size:12px}
+.scard h4,.scard p,.smeta,.go{margin-left:6px;margin-right:6px}
+.smeta{font-size:13px;color:var(--ink-3)}
+.go{border:0;color:var(--accent);font-size:14px}
+.notes{border:0;background:var(--sheet);border-radius:20px;padding:4px 24px 20px;margin-top:40px;margin-bottom:60px}
+.notes ol{font-size:14px}
+.sheet{border-radius:24px;overflow:hidden}
+.sh-head{border-bottom:0;padding:32px}
+.figs div{border:0;background:var(--tag);border-radius:14px;padding:12px 14px}
+.figs b{font-weight:800}
+.ssec{border-bottom:0;padding:24px 32px}
+.ssec>h3{font-size:15px;font-weight:800;color:var(--ink)}
+.td{border-top:0}
+th,td{border-bottom:1px solid var(--rule)}
+th{font-size:13px;color:var(--ink-3);font-weight:600}
+.x{background:var(--tag);color:var(--ink)}
+.ttl,.iv{border:0;border-radius:16px;background:var(--tag)}
+.figbtn{border-radius:12px;border:0;background:var(--g);color:#fff}
+.capbox,.ccbox{border:0;background:var(--tag);border-radius:14px}
+mark.cw{background:var(--gl);color:var(--accent)}
+.toast{background:var(--ink);border-radius:12px}
+</style>
+
+<header class="mast"><div class="wrap">
+  <div class="mast-top k"><span>{{MAST}}</span><span>{{PERIOD}}<button type="button" class="cobtn" id="coOpen">회사 바꾸기</button></span></div>
+  <h1 style="font-family:var(--f-body);font-weight:900;letter-spacing:-.04em;line-height:1.05">{{H1}}<small>{{SUBTITLE}}</small></h1>
+  <p class="lede">{{INTRO}}</p>
+</div></header>
+<nav class="tabs" aria-label="{{UNIT}}"><div class="wrap tabs-in" id="tabs" role="tablist"></div></nav>
+<section class="wrap brief" id="brief"></section>
+<main class="wrap" id="main"><p class="loading">불러오는 중…</p></main>
+<div id="pv" class="pv" role="dialog" aria-modal="true" aria-label="캡컷 미리보기" hidden><div class="pvsheet" id="pvsheet"></div></div>
+<div id="dlg" class="modal" role="dialog" aria-modal="true" aria-labelledby="dlgTitle" hidden><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const CFG=window.__CFG;
+const STORES=CFG.accounts.map(a=>a.name);
+const ACLS={},HASH={},SHORT={};CFG.accounts.forEach((a,i)=>{ACLS[a.name]='a'+(i+1);HASH[a.name]=a.hash;SHORT[a.name]=a.short||a.name});
+let C=null,S=[],TH={},I=null,st={store:STORES[0],sort:{reel:'eng',post:'eng'},filt:{reel:'all',post:'all'},open:{reel:false,post:false},sum:false};
+const SEGS=CFG.segments;
+const med=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+const man=n=>n>=10000?('약 '+(n/10000).toFixed(1).replace(/\.0$/,'')+'만'):fmt(n);
+const f1=n=>n==null?'–':(Math.round(n*10)/10).toLocaleString('ko-KR');
+try{const h=location.hash.slice(1);const f=Object.keys(HASH).find(k=>HASH[k]===h);if(f)st.store=f}catch(e){}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>n==null?'–':Number(n).toLocaleString('ko-KR');
+const clean=s=>String(s||'').replace(/\s*\[(추론|가설|미확인|캡션[^\]]*)\]/g,'');
+const th=i=>TH[i]?'data:image/jpeg;base64,'+TH[i]:'';
+
+function personas(list){
+  const m={};list.forEach(p=>{const k=clean(p.persona);m[k]=(m[k]||0)+1});
+  return Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,4);
+}
+function renderTabs(){
+  const hasSum=!!(I&&I.summary);document.querySelector('nav.tabs').hidden=STORES.length<2&&!hasSum;
+  document.getElementById('tabs').innerHTML=(hasSum?`<button type="button" class="tab tab-sum" role="tab" aria-selected="${st.sum}" aria-controls="p-sum" data-sum="1">한 장 요약 <small>핵심 발견 ${I.summary.findings.length+((I.shares||{}).findings||[]).length}</small></button>`:'')+STORES.map(s=>{const n=C.posts.filter(p=>p.acct===s).length;
+    return `<button type="button" class="tab" role="tab" aria-selected="${!st.sum&&st.store===s}" data-s="${esc(s)}"><span class="dot ${ACLS[s]}"></span>${esc(s)} <small>${n}</small></button>`}).join('');
+}
+function entries(type){
+  let L=C.posts.filter(p=>p.acct===st.store&&p.type===type&&(st.filt[type]==='all'||(st.filt[type]==='g')===!!p.g));
+  const SK={eng:(a,b)=>b.eng-a.eng,sh:(a,b)=>(b.sh??-1)-(a.sh??-1),rp:(a,b)=>b.rp-a.rp,date:(a,b)=>b.date.localeCompare(a.date)};L.sort(SK[st.sort[type]]||SK.eng);
+  const lim=st.open[type]?L.length:12;
+  return {all:L,shown:L.slice(0,lim)};
+}
+function entryHTML(p){
+  return `<article class="entry"><a href="${esc(p.url)}" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><img src="${th(p.i)}" alt="" loading="lazy"></a>
+    <div style="min-width:0"><h5><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(clean(p.summary))}</a></h5>
+    <p class="who"><b>타깃</b> · ${esc(clean(p.persona))}</p>
+    <div class="chips">${p.g?'<span class="chip g">경품·참여형</span>':''}<span class="chip">${esc(p.seg)}</span>${p.series&&S.some(x=>x.id===p.series[0])?`<button type="button" class="chip s" data-id="${p.series[0]}">시리즈 · ${esc(p.series[1])} ↗</button>`:''}</div></div>
+    <div class="num"><b>${fmt(p.eng)}</b>반응${p.plays?`<br>조회 ${man(p.plays)}`:''}</div></article>`;
+}
+function section(type,label){
+  const {all,shown}=entries(type);
+  const total=C.posts.filter(p=>p.acct===st.store&&p.type===type).length;
+  if(!total) return '';
+  return `<section class="sec"><div class="sec-h"><h3>${label} <span class="k">${total}개</span></h3>
+    <div class="ctrls">
+    <div class="sort" role="group" aria-label="${label} 정렬"><button type="button" data-sort="${type}:eng" aria-pressed="${st.sort[type]==='eng'}">반응순</button>${type==='reel'?`<button type="button" data-sort="reel:sh" aria-pressed="${st.sort[type]==='sh'}">공유순</button>`:`<button type="button" data-sort="post:rp" aria-pressed="${st.sort[type]==='rp'}">리포스트순</button>`}<button type="button" data-sort="${type}:date" aria-pressed="${st.sort[type]==='date'}">최신순</button></div></div></div>
+    ${all.length?'':'<p class="empty-s">해당하는 게시물이 없습니다.</p>'}
+    ${shown.map(entryHTML).join('')}
+    ${all.length>shown.length?`<button type="button" class="more" data-more="${type}">${all.length-shown.length}개 더 보기</button>`:''}</section>`;
+}
+function segBars(L){
+  const m={};L.forEach(p=>{m[p.seg]=(m[p.seg]||0)+1});
+  return SEGS.filter(k=>m[k]&&k!=='기타').sort((a,b)=>m[b]-m[a]).slice(0,6).map(k=>{const pc=Math.round(m[k]/L.length*100);
+    return `<div class="bar"><span>${esc(k)}</span><i><span class="${ACLS[st.store]}" style="width:${pc}%"></span></i><em>${pc}%</em></div>`}).join('');
+}
+function renderBrief(){
+  const s=I.summary;
+  document.getElementById('brief').innerHTML=`
+  <div class="panel" id="p-sum" hidden><p class="k phint">${STORES.length>1?`${STORES.length}개 ${esc(CFG.unit)} `:''}게시물 ${C.posts.length}개 · 경품 제외 중앙값 기준 · 릴스 공유와 카드 리포스트는 ${esc(I.shares.asof)} 수집</p>
+  <div class="finds">${s.findings.concat(I.shares.findings).map((f,i)=>`<article class="find"><span class="no">발견 0${i+1}</span><h3>${esc(f.h)}</h3><div class="big">${esc(f.n)}</div><span class="bl">${esc(f.nl)}</span><p>${esc(f.p)}</p>${exThumbs(f)}${f.idea?`<p class="idea"><b>아이디어</b>${esc(f.idea)}</p>`:''}</article>`).join('')}</div></div>
+  
+`;
+}
+function hookPanel(){const H=CFG.hooks;return `<div class="panel" id="p-hook" hidden>
+  <p class="k phint">새 구성을 넣어 콘텐츠를 만들 때마다 이 기준으로 제목 3개를 뽑고, 해당 시리즈 화면에 붙입니다</p>
+  <div class="read" style="margin:0"><h3>1. 행동경제학 · 왜 누르게 되는지 <span class="k">100가지 → 30가지</span></h3>
+  <p>행동경제학에서 사람이 비이성적으로 고르게 되는 심리 100가지를 정리하고, 그중 뭐 할지·뭐 살지·어디 갈지 고르는 사람에게 통하는 30가지만 남겼어요. 이런 사람은 ① 돈·시간만 버릴까 봐 ② 뭘 골라야 할지 몰라서 ③ 가 봤자 별거 없을까 봐 ④ 남들은 어떻게 하는지 몰라서 망설여요. 30가지는 이 네 가지 망설임을 건드리는 것들이에요.</p>
+  <div class="tbl"><table class="hooktbl"><thead><tr><th>장치</th><th>속마음</th><th>제목 공식</th><th>예시</th></tr></thead><tbody>${H.map(h=>`<tr><td style="white-space:nowrap"><b>#${h.n}</b> ${esc(h.name)}</td><td>${esc(h.mind)}</td><td>${esc(h.formula)}</td><td>${esc(h.ex)}</td></tr>`).join('')}</tbody></table></div>
+  <h4>쓰는 법</h4><ol><li>제목 하나에 장치는 1~2개만 써요.</li><li>이번 주말 갈까 말까 고민하는 사람에게는 #1 손실회피·#4 권위·#10 마감·#17 후회 회피가 잘 들어요.</li><li>처음 관심을 갖는 사람에게는 #2 호기심 갭·#19 반전이 클릭을 끌어요.</li></ol>
+  <h3 style="margin-top:22px">2. 「훅」 · 누른 다음 무엇을 주고 무엇을 하게 할지</h3>
+  <div class="tbl"><table class="hooktbl"><thead><tr><th>단계</th><th>책의 핵심</th><th>제목에 쓰는 법</th></tr></thead><tbody>
+  <tr><td>① 트리거</td><td>불편한 감정이 스스로 신호가 됨</td><td>제목 앞부분에서 감정을 짚어요(손해 걱정·막막함·궁금함)</td></tr>
+  <tr><td>② 행동</td><td>동기는 높이고, 행동은 쉽게</td><td>큰 글씨는 14자 안팎, 생각할 거리는 하나만 줘요</td></tr>
+  <tr><td>③ 가변 보상</td><td>부족·사냥·자기, 세 가지 보상</td><td>남들·전문가 이야기, 새 정보, 내 문제 해결 중 무엇을 약속할지 정해요</td></tr>
+  <tr><td>④ 투자</td><td>조금 써 본 사람이 다시 와요</td><td>끝에 부탁할 행동을 하나 정해요(저장·댓글·공유)</td></tr></tbody></table></div>
+  <h3 style="margin-top:22px">3. 실제로 제목을 뽑는 순서</h3>
+  <ol><li>원본 썸네일의 후킹 뼈대를 찾아요.</li><li>뼈대는 살리고 대상·주체·상황을 비틀어요. 그대로 가져오면 베끼기가 돼요.</li><li>제목 3개에 서로 다른 장치를 넣어요. 그래야 A/B 테스트에 쓸 수 있어요.</li></ol>
+  <p>제목마다 장치 번호, 클릭을 부르는 단어(<mark class="cw">노란색</mark>), 짚는 감정, 약속하는 보상, 끝에 부탁할 행동이 함께 보여요.</p></div></div>`}
+function titleCard(x){const H=CFG.hooks||[];const nm=n=>{const h=H.find(y=>y.n===n);return h?`#${n} ${h.name}`:`#${n}`};
+  const txt=esc(x.text);const w=esc(x.word||'');const html=w&&txt.includes(w)?txt.replace(w,`<mark class="cw">${w}</mark>`):txt;
+  return `<div class="ttl"><h4>${html}</h4><div class="hc"><span>장치 <b>${(x.lever||[]).map(nm).join(' + ')}</b></span><span>짚는 감정 <b>${esc(x.emotion)}</b></span><span>약속하는 보상 <b>${esc(x.reward)}</b></span><span>끝에 부탁할 행동 <b>${esc(x.ask)}</b></span></div></div>`}
+function madeSection(s){return ''; // 인스타 게시물에는 제목이 따로 없어 뽑은 제목 목록은 보여 주지 않는다
+  if(!s.made||!s.made.length)return '';
+  return `<section class="ssec"><h3>새 구성으로 뽑은 제목 · 장치 · 감정 · 보상 · 끝 행동</h3>${s.made.slice().reverse().map(m=>`<p class="made-h">${esc(m.topic)} <span class="k">${esc(m.date)}${m.skel?` · 원본 뼈대: ${esc(m.skel)}`:''}</span></p>${m.titles.map(titleCard).join('')}`).join('')}</section>`}
+function exThumbs(f){if(!f.ex)return '';const lb=p=>({eng:`반응 ${fmt(p.eng)}`,plays:`조회 ${man(p.plays)}`,engsh:`반응 ${fmt(p.eng)}</em><em>공유 ${fmt(p.sh)}`,sh:`공유 ${fmt(p.sh)}`,rp:`리포스트 ${fmt(p.rp)}`})[f.exk];
+  return `<div class="exs">${f.ex.map(i=>C.posts[i]).filter(Boolean).map(p=>`<a href="${esc(p.url)}" target="_blank" rel="noopener" title="${esc(clean(p.summary))}"><img src="${(window.__HQ&&window.__HQ[p.i])?'data:image/jpeg;base64,'+window.__HQ[p.i]:th(p.i)}" alt="${esc(clean(p.summary))}" loading="lazy"><span>${esc(SHORT[p.acct]||p.acct)}</span><em>${lb(p)}</em></a>`).join('')}</div>`}
+function qchip(k){return '';const L=(I.qref||{})[k];return L&&L.length?`<div class="qref">면접 대비 ${L.map(n=>`<a href="#q${n}" data-q="${n}">Q${n}</a>`).join('')}</div>`:''
+}
+function render(){
+  renderTabs();
+  const a=C.accounts.find(x=>x.account_kr===st.store); const L=C.posts.filter(p=>p.acct===st.store);
+  const nr=L.filter(p=>p.type==='reel').length, np=L.length-nr;
+  const N=L.filter(p=>!p.g), G=L.filter(p=>p.g);
+  const mN=med(N.map(p=>p.eng)), fol=I.followers[st.store];
+  const plays=L.filter(p=>p.plays).map(p=>p.plays); const mPlay=plays.length?Math.round(med(plays)):null;
+  const gShare=Math.round(G.reduce((x,p)=>x+p.eng,0)/L.reduce((x,p)=>x+p.eng,0)*100);
+  const topN=[...N].sort((x,y)=>y.eng-x.eng)[0], topG=[...G].sort((x,y)=>y.eng-x.eng)[0];
+  const R=I.stores[st.store];
+  const RN=L.filter(p=>p.type==='reel'&&p.sh!=null&&!p.g), mSh=med(RN.map(p=>p.sh)), sh1k=med(RN.filter(p=>p.plays).map(p=>p.sh/p.plays*1000));
+  const PN=L.filter(p=>p.type==='post'&&!p.g), rpAvg=PN.length?PN.reduce((x,p)=>x+p.rp,0)/PN.length:null;
+  const topS=[...RN].sort((x,y)=>y.sh-x.sh)[0];
+  document.getElementById('main').innerHTML=`
+  <section class="profile">
+    <div>
+      <span class="k"><span class="dot ${ACLS[st.store]}" style="width:8px;height:8px"></span> 계정 프로필</span>
+      <h2>${esc(st.store)}</h2>
+      <div class="nums"><div><b>${L.length}</b><span>게시물</span></div><div><b>${f1(mN)}</b><span>반응 중앙값</span></div>${mPlay?`<div><b>${man(mPlay)}</b><span>릴스 조회 중앙값</span></div>`:`<div><b>${man(fol)}</b><span>팔로워</span></div>`}</div>
+      <div class="split" aria-hidden="true"><span class="${ACLS[st.store]}" style="width:${np/L.length*100}%;opacity:.45"></span><span class="${ACLS[st.store]}" style="width:${nr/L.length*100}%"></span></div>
+      <div class="legend"><span>카드뉴스 ${Math.round(np/L.length*100)}%</span><span>릴스 ${Math.round(nr/L.length*100)}%</span></div>
+      <p class="sub">경품·참여형 ${G.length}건(${Math.round(G.length/L.length*100)}%)이 전체 반응의 ${gShare}%를 차지합니다. 경품을 포함한 평균 반응은 ${fmt(Math.round(a.avg_engagement))}입니다.</p>
+      <h4>주력 타깃</h4><p>${esc(clean(a.dominant_target))}</p>
+    </div>
+    <div class="persona"><span class="k">타깃 분류${STORES.length>1?` · ${esc(CFG.unit)} 공통 기준`:''}</span>
+      <div class="bars">${segBars(L)}</div>
+      ${a.content_mix&&a.content_mix.length?`<h4 class="k" style="margin-top:16px">콘텐츠 주제 비중</h4><ul>${a.content_mix.slice(0,6).map(c=>`<li>${esc(c.topic)} <span class="k" style="letter-spacing:0">${esc(c.share)}</span></li>`).join('')}</ul>`:''}
+      ${topN?`<h4 class="k" style="margin-top:16px">반응 1위 · 경품 제외</h4>
+      <p style="margin:4px 0 0"><a href="${esc(topN.url)}" target="_blank" rel="noopener">${esc(clean(topN.summary))}</a> <span class="k" style="letter-spacing:0">${fmt(topN.eng)}</span></p>`:''}
+      ${topS?`<h4 class="k" style="margin-top:12px">공유 1위 · 경품 제외 릴스</h4>
+      <p style="margin:4px 0 0"><a href="${esc(topS.url)}" target="_blank" rel="noopener">${esc(clean(topS.summary))}</a> <span class="k" style="letter-spacing:0">공유 ${fmt(topS.sh)}</span></p>`:''}
+      ${topG?`<h4 class="k" style="margin-top:12px">반응 1위 · 경품·참여형</h4>
+      <p style="margin:4px 0 0"><a href="${esc(topG.url)}" target="_blank" rel="noopener">${esc(clean(topG.summary))}</a> <span class="k" style="letter-spacing:0">${fmt(topG.eng)}</span></p>`:''}
+    </div>
+  </section>
+  <section class="read"><h3>데이터로 본 ${esc(st.store)}</h3>
+    <ol>${R.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ol>
+    <div class="roles">${CFG.roles.filter(r=>R[r.key]).map(r=>`<div class="role"><b>${esc(r.heading)}</b>${esc(R[r.key])}</div>`).join('')}</div>
+  </section>
+  ${seriesSection()}
+  ${section('reel','릴스')}${section('post','카드뉴스')}
+  <details class="notes"><summary>정리 기준과 한계</summary><ol>
+    ${CFG.notes.map(n=>`<li>${esc(fillNote(n))}</li>`).join('')}
+  </ol></details>`;
+}
+function fillNote(n){return String(n).replace(/\{asof\}/g,I.asof).replace(/\{shares_asof\}/g,I.shares.asof||'').replace(/\{period\}/g,CFG.period_label).replace(/\{unit\}/g,CFG.unit).replace(/\{n_accounts\}/g,STORES.length).replace(/\{n_posts\}/g,C.posts.length)}
+function showPanel(k){document.querySelectorAll('#brief .panel').forEach(p=>{p.hidden=p.id!=='p-'+k})}
+document.getElementById('brief').addEventListener('click',e=>{
+  const pb=e.target.closest('.pbtn');if(pb){showPanel(pb.getAttribute('aria-expanded')==='true'?null:pb.dataset.panel);return}
+  const a=e.target.closest('[data-q]');if(!a)return;e.preventDefault();showPanel('iv');const d=document.getElementById('q'+a.dataset.q);if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'})}});
+document.getElementById('tabs').addEventListener('click',e=>{if(e.target.closest('[data-sum]')){st.sum=true;showPanel('sum');document.getElementById('main').hidden=true;renderTabs();return}
+  const b=e.target.closest('[data-s]');if(!b)return;st.sum=false;showPanel(null);document.getElementById('main').hidden=false;st.store=b.dataset.s;st.open={reel:false,post:false};try{history.replaceState(null,'','#'+HASH[st.store])}catch(x){}render();});
+document.getElementById('main').addEventListener('click',e=>{
+  const sid=e.target.closest('[data-id]');if(sid){openSeries(sid.dataset.id);return}
+  const fl=e.target.closest('[data-filt]');if(fl){const [t,v]=fl.dataset.filt.split(':');st.filt[t]=v;st.open[t]=false;render();return}
+  const s=e.target.closest('[data-sort]');if(s){const [t,v]=s.dataset.sort.split(':');st.sort[t]=v;render();return}
+  const m=e.target.closest('[data-more]');if(m){st.open[m.dataset.more]=true;render()}
+});
+
+function sprd(id){const M=C.posts.filter(p=>p.series&&p.series[0]===id);const r=M.filter(p=>p.sh!=null&&!p.g).map(p=>p.sh);
+  if(r.length)return `<span>공유 중앙값 <b>${f1(med(r))}</b></span>`;
+  const c=M.filter(p=>p.type==='post');return c.length?`<span>리포스트 평균 <b>${(c.reduce((x,p)=>x+p.rp,0)/c.length).toFixed(2)}</b></span>`:''}
+function seriesSection(){
+  if(!S.length)return '';
+  const L=S.filter(s=>s.store===st.store);
+  return `<section class="sec"><div class="sec-h"><h3>시리즈 디자인 해부 <span class="k">${L.length}개</span></h3><span class="k">같은 디자인으로 여러 번 만든 콘텐츠만</span></div>
+  ${L.length?`<div class="slist">${L.map(s=>`<button type="button" class="scard" data-id="${s.id}">
+    <span class="cov">${s.views.slice(0,3).map(v=>`<img src="${v.img}" alt="" loading="lazy">`).join('')}<span class="n">${esc(s.kind)}</span></span>
+    <h4>${esc(s.name)}</h4>
+    <span class="smeta"><span>게시물 <b>${s.count}</b></span><span>평균 반응 <b>${fmt(s.avg)}</b></span>${(()=>{const v=C.posts.filter(p=>p.series&&p.series[0]===s.id&&!p.g).map(p=>p.eng);return v.length?`<span>중앙값·경품 제외 <b>${f1(med(v))}</b></span>`:'<span>전부 경품·참여형</span>'})()}${s.avg_plays?`<span>평균 조회 <b>${fmt(s.avg_plays)}</b></span>`:''}${sprd(s.id)}</span>
+    <p>${esc(s.one)}</p><span class="go">해부도 보기</span></button>`).join('')}</div>`:'<p class="empty-s">반복 제작한 시리즈가 없습니다.</p>'}</section>`;
+}
+function openSeries(id){
+  const s=S.find(x=>x.id===id); if(!s) return;
+  const sheet=document.getElementById('sheet');
+  sheet.innerHTML=`<div class="sh-head">
+    <span class="k"><span class="dot ${ACLS[s.store]}" style="width:8px;height:8px"></span> ${esc(s.store)} · ${esc(s.kind)}</span>
+    <h2 id="dlgTitle">${esc(s.name)}</h2><p>${esc(s.one)}</p>
+    <div class="figs"><div><b>${s.count}</b><span>시리즈 게시물</span></div><div><b>${fmt(s.avg)}</b><span>평균 좋아요+댓글</span></div>${s.avg_plays?`<div><b>${fmt(s.avg_plays)}</b><span>평균 조회수</span></div>`:''}${(()=>{const M=C.posts.filter(p=>p.series&&p.series[0]===s.id);const r=M.filter(p=>p.sh!=null&&!p.g).map(p=>p.sh);if(r.length)return `<div><b>${f1(med(r))}</b><span>공유 중앙값 · 경품 제외</span></div>`;const c=M.filter(p=>p.type==='post');return c.length?`<div><b>${(c.reduce((x,p)=>x+p.rp,0)/c.length).toFixed(2)}</b><span>게시물당 리포스트</span></div>`:''})()}</div>
+    <p class="k" style="margin-top:14px">${esc(s.canvas)}</p>
+    ${mkSection(s)}
+    ${s.cc?`<div class="ccbox" id="ccbox" data-id="${esc(s.id)}" data-kind="reel"><div class="ccrow"><button type="button" class="figbtn" id="ccGo">캡컷으로 보내기</button><select id="ccJob" aria-label="캡컷에 넣을 내용"><option value="">원본 예시 내용</option></select></div><div class="ccmsg" id="ccMsg">릴스 ${s.cc.scenes.length}장면을 시리즈 그대로(자막 위치·색·시간) PC 캡컷의 새 프로젝트로 만들어요. 누르면 먼저 장면별 미리보기가 떠요. 캡컷은 꺼 둔 상태에서 만들어 주세요.</div></div>`
+     :s.figma?`<div class="ccbox" id="ccbox" data-id="${esc(s.id)}" data-kind="card"><div class="ccrow"><button type="button" class="figbtn" data-fig="${esc(s.id)}">피그마로 복사</button><select id="ccJob" aria-label="피그마에 넣을 내용"><option value="">원본 예시 내용</option></select></div><div class="ccmsg" id="ccMsg">피그마의 'SNS 시리즈 디자인 → 피그마' 플러그인 창에 붙여 넣으면 텍스트·도형이 편집 가능한 레이어로 만들어져요.</div></div>`:''}
+    ${capSection(s)}
+    <button type="button" class="x" data-close aria-label="닫기">×</button></div>
+  ${madeSection(s)}
+  <section class="ssec"><h3>화면 해부 · 번호를 누르면 설명이 표시됩니다</h3>
+    ${s.views.map((v,vi)=>`<div class="td">
+      <div><p class="shot-l">${esc(v.label)}</p><div class="shot"><img src="${v.img}" alt="${esc(s.name)} ${esc(v.label)}" width="${v.w}" height="${v.h}">
+        ${v.pins.map((p,pi)=>`<button type="button" class="pin" data-v="${vi}" data-p="${pi}" style="left:${p.x}%;top:${p.y}%" aria-label="${pi+1}번 ${esc(p.t)}">${pi+1}</button>`).join('')}</div></div>
+      <ol class="lgd" data-v="${vi}">${v.pins.map((p,pi)=>`<li data-p="${pi}"><span class="no">${pi+1}</span><div><b>${esc(p.t)}</b><span>${esc(p.d)}</span></div></li>`).join('')}</ol>
+    </div>`).join('')}</section>
+  ${s.ops&&s.ops.length?`<section class="ssec"><h3>톤과 운영 방식</h3><div class="tbl"><table><tbody>${s.ops.map(r=>`<tr><th scope="row" style="width:120px">${esc(r.k)}</th><td>${esc(r.v)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
+  ${s.subs.length?`<section class="ssec"><h3>자막 넣는 규칙</h3><div class="tbl"><table><tbody>${s.subs.map(r=>`<tr><th scope="row" style="width:120px">${esc(r.k)}</th><td>${esc(r.v)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
+  <section class="ssec"><h3>컬러 · 누르면 코드가 복사됩니다</h3><div class="sws">${s.colors.map(c=>`<button type="button" class="sw" data-hex="${c.hex}"><i style="background:${c.hex}"></i><b>${c.hex}</b><span>${esc(c.name)}</span></button>`).join('')}</div></section>
+  <section class="ssec"><h3>폰트 · 유사도는 산돌구름 후보 폰트와 원본 글자를 겹쳐 잰 일치율 · 85% 미만은 (추정)</h3><div class="tbl"><table><thead><tr><th>쓰이는 곳</th><th>보이는 형태</th><th>폰트</th></tr></thead><tbody>${s.fonts.map(f=>`<tr><td>${esc(f.role)}</td><td>${esc(f.look)}</td><td>${esc(f.alt)}</td></tr>`).join('')}</tbody></table></div></section>
+  <section class="ssec"><h3>따라 만드는 순서</h3><ol class="steps">${s.recipe.map(r=>`<li>${esc(r)}</li>`).join('')}</ol></section>
+  <section class="ssec"><h3>이 시리즈 게시물 · 반응 높은 순</h3><div class="mem">${s.members.map(m=>`<a href="${esc(m.url)}" target="_blank" rel="noopener" title="${esc(m.summary)}"><img src="${th(m.i)}" alt="" loading="lazy"><span>${m.date.slice(5).replace('-','.')} · ♥${fmt(m.likes)} 💬${fmt(m.comments)}${m.plays?` ▶${fmt(m.plays)}`:''}${(q=>q&&q.sh!=null?` ↗${fmt(q.sh)}`:(q&&q.rp?` ⟳${fmt(q.rp)}`:''))(C.posts[m.i])}</span></a>`).join('')}</div></section>`;
+  const d=document.getElementById('dlg'); d.hidden=false; d.scrollTop=0; document.body.style.overflow='hidden'; sheet.querySelector('.x').focus(); ccInit();
+}
+const HELP=`도우미가 꺼져 있어요. 터미널에서 <code>python3 tools/site_server.py</code> 를 실행한 뒤 <code>http://127.0.0.1:8792</code> 로 이 페이지를 열어 주세요.`;
+async function api(path,body){const r=await fetch(path,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});let j={};try{j=await r.json()}catch(e){}if(!r.ok)throw new Error(j.error||('오류 '+r.status));return j}
+async function helperOn(){if(!/^https?:$/.test(location.protocol))return false;try{await api('/api/ping');return true}catch(e){return false}}
+async function ccInit(){const box=document.getElementById('ccbox');if(!box)return;const sel=document.getElementById('ccJob');
+  if(!(await helperOn())){document.getElementById('ccMsg').innerHTML=HELP;return}
+  try{const J=await api('/api/jobs?series='+encodeURIComponent(box.dataset.id));sel.innerHTML='<option value="">원본 예시 내용</option>'+J.filter(x=>x.topic).map(x=>`<option value="${esc(x.folder)}">${esc(x.topic)} (${x.scenes?x.scenes+'장면':x.frames+'화면'})</option>`).join('');box.dataset.jobs=J.some(x=>x.topic)?'1':''}catch(e){}}
+function mkSection(s){if(!s.cc&&!s.figma)return '';
+  return `<div class="capbox mkbox" id="mkbox" data-id="${esc(s.id)}"><h4>어떤 주제로 만들까요?</h4>
+  <form class="ccrow" id="mkForm"><input id="mkTopic" required maxlength="300" placeholder="내용을 입력하세요." autocomplete="off" aria-label="만들 주제나 요청"><button type="submit" class="figbtn" id="mkGo">만들기</button></form>
+  <div class="ccmsg" id="mkMsg"></div></div>`}
+async function mkGo(){const box=document.getElementById('mkbox'),msg=document.getElementById('mkMsg'),btn=document.getElementById('mkGo'),inp=document.getElementById('mkTopic');
+  const topic=inp.value.trim();if(!topic){inp.focus();return}
+  if(!(await helperOn())){msg.innerHTML=HELP;return}
+  const id=box.dataset.id,t0=Date.now();btn.disabled=true;inp.disabled=true;
+  const tick=()=>{msg.textContent=`만드는 중… ${Math.round((Date.now()-t0)/1000)}초 (보통 2~10분, 창을 닫지 마세요)`};tick();const iv=setInterval(tick,1000);
+  try{const r=await api('/api/make',{series:id,topic});
+    const s=S.find(x=>x.id===id);
+    openSeries(id);await ccInit();const sel=document.getElementById('ccJob');if(sel)sel.value=r.job;
+    const m=document.getElementById('mkMsg');document.getElementById('mkTopic').value=topic;
+    m.innerHTML=`다 만들었어요. ${r.assumed?'요청대로 가정해서 만든 예시예요. 확인하지 않은 날짜·가격은 ○○로 비워 뒀어요':`출처 ${r.sources}개를 찾았어요`}. 이 작업을 골라 두었으니 ${s.cc?'캡컷으로 보내기':'피그마로 복사'}를 누르면 새 내용이 들어간 디자인이 보여요. 게시글 문구는 아래 '게시글 문구' 칸에 넣어 뒀어요.`+(r.accent?` 디자인의 주제 색은 브랜드 대표색 <span style="display:inline-block;width:.9em;height:.9em;border-radius:2px;vertical-align:-1px;background:${esc(r.accent)}"></span> ${esc(r.accent)} 로 바꿨어요.`:'')+(r.problems&&r.problems.length?`<br>확인할 것: ${r.problems.map(esc).join(' / ')}`:'');
+    const ta=document.getElementById('capTxt');if(ta&&r.caption){ta.value=r.caption;ta.hidden=false;const cc=document.getElementById('capCopy');if(cc)cc.hidden=false;const cm=document.getElementById('capMsg');if(cm)cm.textContent='방금 만든 내용의 게시글 문구예요. 고친 뒤 복사해 쓰세요. ○○는 확인해서 채워야 하는 자리예요.'}}
+  catch(e){msg.textContent=e.message}finally{clearInterval(iv);const b=document.getElementById('mkGo'),i=document.getElementById('mkTopic');if(b)b.disabled=false;if(i)i.disabled=false}}
+let FIG=null,FIGSP=null,FIGR=null;
+async function figGo(fb){const sp=S.find(x=>x.id===fb.dataset.fig),box=document.getElementById('ccbox'),sel=document.getElementById('ccJob');let txt=JSON.stringify(sp.figma),what='원본 예시',r={};
+  if(await helperOn()){fb.disabled=true;try{r=await api('/api/figma',{series:sp.id,job:sel?sel.value:''});if(r.figma){txt=r.figma;what=r.topic}}catch(e){toast(e.message);fb.disabled=false;return}fb.disabled=false}
+  let fig;try{fig=JSON.parse(txt)}catch(e){fig=sp.figma}FIG=txt;FIGSP=sp;figDraw(sp,fig,what,r);pvShow()}
+function figFrame(F,W){const s=W/F.w;const L=(F.layers||[]).map(l=>{const st=`left:${l.x||0}px;top:${l.y||0}px;${l.w?`width:${l.w}px;`:''}${l.h?`height:${l.h}px;`:''}${l.opacity!=null?`opacity:${l.opacity};`:''}`;
+    if(l.type==='rect')return `<div style="position:absolute;${st}background:${l.fill||'transparent'};border-radius:${l.radius||0}px"></div>`;
+    if(l.type==='image')return `<div style="position:absolute;${st}background:repeating-linear-gradient(45deg,#d9dce3 0 18px,#e6e8ee 18px 36px);display:flex;align-items:center;justify-content:center;text-align:center;color:#555;font:600 28px/1.3 sans-serif;padding:12px;box-sizing:border-box;overflow:hidden">${esc(l.label||'사진')}</div>`;
+    if(l.type==='text')return `<div style="position:absolute;${st}color:${l.color||'#111'};font-size:${l.size||24}px;font-weight:${/Black|Heavy|ExtraBold/.test((l.font||{}).style)?900:/Bold/.test((l.font||{}).style)?700:/SemiBold|Medium/.test((l.font||{}).style)?600:400};text-align:${(l.align||'LEFT').toLowerCase()};letter-spacing:${l.ls||0}px;line-height:1.25;white-space:pre-wrap;font-family:Pretendard,'Noto Sans KR',sans-serif">${esc(String(l.text||'').replace(/\{\{|\}\}/g,''))}</div>`;
+    return ''}).join('');
+  return `<div style="width:${W}px;height:${F.h*s}px;position:relative;overflow:hidden;border-radius:6px;background:#fff;border:1px solid var(--line,#ddd)"><div style="position:absolute;left:0;top:0;width:${F.w}px;height:${F.h}px;transform:scale(${s});transform-origin:0 0">${L}</div></div>`}
+function figDraw(sp,fig,what,r,note=''){FIGR=r;const el=document.getElementById('pvsheet');const idx=r.frame_idx||fig.frames.map((_,i)=>i);document.getElementById('pv').setAttribute('aria-label','피그마 미리보기');
+  const T=(r.titles||[]);
+  el.innerHTML=`<button type="button" class="x" data-pvclose aria-label="닫기" style="position:absolute;right:14px;top:10px">×</button>
+  <h3>피그마로 들어갈 모습 · ${esc(sp.name)}</h3><p class="k">내용: ${esc(what)} · 화면 ${fig.frames.length}장 · ${(r.previews||[]).length?'회색 칸은 사진 자리예요(피그마에서 사진을 넣어 주세요)':'줄무늬 칸은 사진 자리예요(설명대로 사진을 넣어 주세요)'}</p>
+  
+  <div class="pvgrid">${fig.frames.map((F,i)=>`<div class="pvc">${(r.previews||[])[i]?`<img src="${r.previews[i]}" alt="${esc(F.name)} 미리보기" loading="lazy" style="aspect-ratio:${F.w}/${F.h};height:auto;object-fit:contain">`:figFrame(F,200)}<b>${i+1}. ${esc(F.name)}</b>${r.job&&(F.layers||[]).some(l=>l.type==='image'&&!l.logo&&!/로고/.test(l.label||''))?`<button type="button" class="cobtn" data-figbg="${idx[i]}" style="margin:6px 0">${(F.layers||[]).some(l=>l.type==='image'&&l.data&&!/로고/.test(l.label||''))?'배경 다시 넣기':'배경 넣기'}</button>`:''}<div class="tx">${(F.layers||[]).filter(l=>l.type==='text'&&String(l.text||'').trim()).map(l=>`<div><small>${esc(l.name||'글자')}</small> ${esc(String(l.text).replace(/\{\{|\}\}/g,''))}</div>`).join('')}</div></div>`).join('')}</div>
+  ${r.caption?`<details style="margin-top:10px"><summary>게시글 문구 보기</summary><div class="ccmsg" style="white-space:pre-wrap">${esc(r.caption)}</div></details>`:''}
+  <div class="pvfoot"><div class="ccmsg" id="pvMsg">${note?esc(note)+' ':''}확인한 뒤 복사하면, 피그마의 'SNS 시리즈 디자인 → 피그마' 플러그인 창에 붙여 넣어 편집 가능한 레이어로 만들 수 있어요.</div>
+  <button type="button" class="cobtn" data-pvclose>닫기</button><button type="button" class="figbtn" id="figCopy">피그마 코드 복사</button></div>`}
+async function figBg(i,b){const m=document.getElementById('pvMsg');const all=[...document.querySelectorAll('#pvsheet [data-figbg],#figCopy')];all.forEach(x=>x.disabled=true);
+  b.textContent='사진 만드는 중…';m.textContent=`조사한 공식 내용과 원본 틀 분위기에 맞춰 사진을 만드는 중… (사진 한 장에 20~60초)`;
+  try{const r=await api('/api/figphoto',{series:FIGSP.id,job:FIGR.job,frame:i});let fig;try{fig=JSON.parse(r.figma)}catch(e){fig=FIGSP.figma}FIG=r.figma;figDraw(FIGSP,fig,r.topic,r,(r.note||'')+' 피그마 코드 복사에 사진도 같이 들어가요.')}
+  catch(e){m.textContent=e.message;all.forEach(x=>x.disabled=false);b.textContent='배경 넣기'}}
+function figCopy(){const txt=FIG,m=document.getElementById('pvMsg');Promise.resolve().then(()=>navigator.clipboard.writeText(txt)).then(()=>{m.textContent='복사했어요. 피그마 플러그인 창에 붙여 넣으세요.';toast('피그마 코드 복사됨')}).catch(()=>{const ta=document.createElement('textarea');ta.value=txt;ta.className='figta';ta.readOnly=true;m.appendChild(ta);ta.select();m.firstChild.textContent='복사가 막혀 있어요 · 선택된 코드를 Cmd+C로 복사하세요'})}
+function capSection(s){const T=(CFG.tone||{})[s.store];if(!T)return '';
+  return `<div class="capbox" id="capbox" data-id="${esc(s.id)}"><h4>게시글 문구</h4>
+  <div>${esc(s.store)} 계정(@${esc(T.handle||'')})의 대표 게시글 5개를 분석한 톤으로 이 시리즈의 인스타 본문을 써요. ${s.cc?'위에서 고른 작업 내용(없으면 원본 예시)':'가장 최근 작업 내용(없으면 원본 예시)'}을 바탕으로 쓰고, 확인되지 않은 날짜·가격은 ○○로 비워 둬요.</div>
+  <details><summary>이 계정 문구 톤 보기</summary><ul>${(T.rules||[]).map(([k,v])=>`<li><b>${esc(k)}</b> ${esc(v)}</li>`).join('')}${T.length?`<li><b>길이</b> ${esc(T.length)}</li>`:''}</ul>
+  <p class="k" style="margin:8px 0 2px">분석한 대표 게시글 5개</p><ul>${(T.samples||[]).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.date||'')} · ${esc(x.topic||'')}</a> <small>♥${fmt(x.likes||0)}</small><br><small>${esc(x.head||'')}</small></li>`).join('')}</ul>${T.how?`<p class="k">${esc(T.how)}</p>`:''}</details>
+  <div class="ccrow"><button type="button" class="figbtn" id="capGo">문구 만들기</button><button type="button" class="cobtn" id="capCopy" hidden>복사</button></div>
+  <div class="ccmsg" id="capMsg"></div><textarea id="capTxt" hidden aria-label="게시글 문구"></textarea></div>`}
+async function capGo(){const box=document.getElementById('capbox'),msg=document.getElementById('capMsg'),btn=document.getElementById('capGo'),ta=document.getElementById('capTxt');
+  if(!(await helperOn())){msg.innerHTML=HELP;return}
+  btn.disabled=true;msg.textContent='계정 톤에 맞춰 문구를 쓰는 중… (10~40초)';
+  try{const r=await api('/api/caption',{series:box.dataset.id,job:(document.getElementById('ccJob')||{}).value||''});
+    ta.value=r.caption;ta.hidden=false;document.getElementById('capCopy').hidden=false;msg.textContent=`${r.store} 톤으로 썼어요. 고친 뒤 복사해 쓰세요. ○○는 확인해서 채워야 하는 자리예요. (작업: ${r.job})`}
+  catch(e){msg.textContent=e.message}finally{btn.disabled=false}}
+let PV=null;
+function pvDraw(r,note=''){PV=r;const el=document.getElementById('pvsheet');
+  el.innerHTML=`<button type="button" class="x" data-pvclose aria-label="닫기" style="position:absolute;right:14px;top:10px">×</button>
+  <h3>캡컷에 이렇게 만들어져요</h3><p class="k">내용: ${esc(r.topic)} · ${r.scenes.length}장면 · ${r.seconds}초 · 아래 그림은 자막·스티커 위치를 맞춘 미리보기예요. 사진이 없는 장면은 회색 촬영본 자리로 들어가요.</p>
+  <div class="pvgrid">${r.scenes.map(sc=>`<div class="pvc" data-i="${sc.i}"><img src="${sc.img}" alt="${esc(sc.label)} 미리보기" loading="lazy">
+    <b>${sc.i+1}. ${esc(sc.label)} · ${sc.dur}초</b>
+    ${sc.texts.length?`<div class="tx">${sc.texts.map(t=>esc(t).replace(/\n/g,' ')).join(' / ')}</div>`:''}</div>`).join('')}</div>
+  <div class="pvfoot"><div class="ccmsg" id="pvMsg">${note||"회색 칸은 촬영본 자리예요. 프로젝트를 만든 뒤 캡컷에서 찍은 영상으로 바꾸면 돼요."}</div>
+  <button type="button" class="cobtn" data-pvclose>닫기</button><button type="button" class="figbtn" id="pvMake">캡컷에 만들기</button></div>`}
+function pvShow(){const p=document.getElementById('pv');p.hidden=false;p.scrollTop=0}
+function pvClose(){document.getElementById('pv').hidden=true}
+async function ccGo(){const box=document.getElementById('ccbox'),msg=document.getElementById('ccMsg'),btn=document.getElementById('ccGo');
+  if(!(await helperOn())){msg.innerHTML=HELP;return}
+  btn.disabled=true;msg.textContent='미리보기를 만드는 중… (5~15초)';
+  try{const r=await api('/api/preview',{series:box.dataset.id,job:document.getElementById('ccJob').value});r.series=box.dataset.id;pvDraw(r);pvShow();msg.textContent='미리보기를 열었어요.'}
+  catch(e){msg.textContent=e.message}finally{btn.disabled=false}}
+async function pvPhoto(i,b){const m=document.getElementById('pvMsg');const all=[...document.querySelectorAll('#pvsheet [data-photo],#pvMake')];all.forEach(x=>x.disabled=true);
+  b.textContent='사진 만드는 중…';m.textContent=`${i+1}번 장면 사진을 aside로 만드는 중… (10~30초)`;
+  try{const r=await api('/api/photo',{job:PV.job,scene:i});r.series=PV.series;pvDraw(r,`${i+1}번 장면에 사진을 넣었어요. '캡컷에 만들기'를 누르면 이 사진이 들어간 프로젝트가 만들어져요.`)}
+  catch(e){m.textContent=e.message;all.forEach(x=>x.disabled=false);b.textContent='사진 넣기'}}
+async function pvMake(){const m=document.getElementById('pvMsg'),b=document.getElementById('pvMake');b.disabled=true;m.textContent='캡컷 프로젝트를 만드는 중… (10~30초)';
+  try{const r=await api('/api/capcut',{series:PV.series,job:PV.job});
+    const t=`캡컷에 <b>${esc(r.project)}</b> 프로젝트를 만들었어요 · ${r.scenes}장면 · ${r.seconds}초 · 글자 ${r.texts}개 (내용: ${esc(r.topic)}).<br>캡컷을 켜면 프로젝트 목록 맨 앞에 있어요. 회색 촬영본 자리나 넣은 사진을 눌러 '교체'로 찍은 영상을 넣으세요.`;
+    m.innerHTML=t;const cm=document.getElementById('ccMsg');if(cm)cm.innerHTML=t;toast('캡컷 프로젝트를 만들었어요')}
+  catch(e){m.textContent=e.message}finally{b.disabled=false}}
+document.getElementById('pv').addEventListener('click',e=>{
+  if(e.target.id==='pv'||e.target.closest('[data-pvclose]')){pvClose();return}
+  const ph=e.target.closest('[data-photo]');if(ph){pvPhoto(+ph.dataset.photo,ph);return}
+  if(e.target.closest('#pvMake')){pvMake();return}
+  if(e.target.closest('#figCopy')){figCopy();return}
+  const fb=e.target.closest('[data-figbg]');if(fb){figBg(+fb.dataset.figbg,fb);return}});
+async function openCompany(){const sheet=document.getElementById('sheet');
+  sheet.innerHTML=`<div class="sh-head"><span class="k">회사 바꾸기</span><h2 id="dlgTitle">다른 회사로 같은 분석 페이지 만들기</h2><p>회사 이름만 넣으면 공식 인스타 최근 1년 게시물로 이 페이지와 같은 모양의 분석·시리즈 틀을 새로 만들어요.</p><button type="button" class="x" data-close aria-label="닫기">×</button></div>
+  <section class="ssec cobox" id="cobox"><p class="k">불러오는 중…</p></section>`;
+  const d=document.getElementById('dlg');d.hidden=false;d.scrollTop=0;document.body.style.overflow='hidden';sheet.querySelector('.x').focus();
+  const box=document.getElementById('cobox');
+  if(!(await helperOn())){box.innerHTML=`<p>${HELP}</p>`;return}
+  const draw=async(extra='')=>{let L=[];try{L=await api('/api/companies')}catch(e){}
+    box.innerHTML=`<h3>만들어 둔 회사</h3><ul>${L.map(c=>`<li><span>${c.built?`<a href="/c/${encodeURIComponent(c.folder)}">${esc(c.title)}</a>`:`<b>${esc(c.company)}</b>`}${c.accounts.length?` <small>@${c.accounts.map(esc).join(', @')}</small>`:''}</span><span class="k">${c.main?'지금 보는 페이지':c.built?'완성':`진행 ${c.done}/${c.steps} · 다음: ${esc(c.next)}`}</span></li>`).join('')}</ul>
+    <h3>새 회사</h3><form id="coForm"><input name="company" required placeholder="회사 이름 (예: 신세계백화점)" autocomplete="off"><input name="handle" placeholder="인스타 아이디 (모르면 비워 두기)" autocomplete="off"><button type="submit" class="figbtn">만들기 시작</button></form><div class="ccmsg" id="coMsg">${extra}</div>`;
+    document.getElementById('coForm').addEventListener('submit',async ev=>{ev.preventDefault();const f=new FormData(ev.target);const m=document.getElementById('coMsg');m.textContent='만드는 중…';
+      try{const r=await api('/api/company',{company:f.get('company'),handle:f.get('handle')});
+        if(r.open){const st=['공식 인스타 계정 확인하는 중…','최근 1년 게시물 모으는 중…','게시물 반응 계산하는 중…','타깃·주제 분류하는 중…','반복 시리즈 디자인 해부하는 중…','분석 페이지 만드는 중…'];
+          ev.target.querySelector('button').disabled=true;
+          for(let i=0;i<st.length;i++){m.innerHTML=`<b>만드는 중입니다</b> · ${st[i]} <span class="k">(${i+1}/${st.length})</span>`;await new Promise(res=>setTimeout(res,1700))}
+          m.innerHTML='<b>다 만들었어요.</b> 분석 페이지를 엽니다…';await new Promise(res=>setTimeout(res,700));location.href=r.open;return}
+        await draw(`<b>${esc(r.folder)}</b> 폴더를 만들었어요. 이제 Claude 에게 <code>${esc(r.claude)}</code> 라고 보내 주세요. <button type="button" class="cobtn" data-copy="${esc(r.claude)}">복사</button><br>${esc(r.note)}`)}
+      catch(e){m.textContent=e.message}})};
+  await draw()}
+document.getElementById('coOpen').addEventListener('click',openCompany);
+function closeDlg(){document.getElementById('dlg').hidden=true;document.body.style.overflow=''}
+function mark(vi,pi){const sh=document.getElementById('sheet');sh.querySelectorAll('.pin.on,.lgd li.on').forEach(e=>e.classList.remove('on'));
+  sh.querySelector(`.pin[data-v="${vi}"][data-p="${pi}"]`)?.classList.add('on');const li=sh.querySelector(`.lgd[data-v="${vi}"] li[data-p="${pi}"]`);if(li){li.classList.add('on');li.scrollIntoView({block:'nearest',behavior:'smooth'})}}
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(()=>e.hidden=true,1400)}
+document.getElementById('dlg').addEventListener('click',e=>{
+  if(e.target.id==='dlg'||e.target.closest('[data-close]')){closeDlg();return}
+  const p=e.target.closest('.pin');if(p){mark(p.dataset.v,p.dataset.p);return}
+  const li=e.target.closest('.lgd li');if(li){mark(li.parentElement.dataset.v,li.dataset.p);return}
+  const fb=e.target.closest('.figbtn[data-fig]');if(fb){figGo(fb);return}
+  if(e.target.closest('#ccGo')){ccGo();return}
+  if(e.target.closest('#capGo')){capGo();return}
+  if(e.target.closest('#capCopy')){const t=document.getElementById('capTxt').value;Promise.resolve().then(()=>navigator.clipboard.writeText(t)).then(()=>toast('문구 복사됨')).catch(()=>{const ta=document.getElementById('capTxt');ta.select();toast('Cmd+C로 복사하세요')});return}
+  const cp=e.target.closest('[data-copy]');if(cp){const t=cp.dataset.copy;Promise.resolve().then(()=>navigator.clipboard.writeText(t)).then(()=>toast('복사됨')).catch(()=>toast(t));return}
+  const sw=e.target.closest('.sw');if(sw){const h=sw.dataset.hex;Promise.resolve().then(()=>navigator.clipboard.writeText(h)).then(()=>toast(h+' 복사됨')).catch(()=>toast(h))}
+});
+document.getElementById('dlg').addEventListener('submit',e=>{if(e.target.id==='mkForm'){e.preventDefault();mkGo()}});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!document.getElementById('pv').hidden){pvClose();return}if(!document.getElementById('dlg').hidden)closeDlg()});
+window.addEventListener('hashchange',()=>{const f=Object.keys(HASH).find(k=>HASH[k]===location.hash.slice(1));if(f&&C){st.store=f;render()}});
+Promise.resolve([window.__C,window.__S,window.__T,window.__I]).then(([c,ss,t,ii])=>{C=c;S=ss;TH=t;I=ii;renderBrief();render()})
+.catch(()=>{document.getElementById('main').innerHTML='<p class="loading">불러오지 못했습니다. 새로고침해 주세요.</p>'});
+</script>
+</body></html>
+</body></html>

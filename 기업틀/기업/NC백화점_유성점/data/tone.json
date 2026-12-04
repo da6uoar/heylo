@@ -1,0 +1,75 @@
+{
+ "NC대전유성점": {
+  "handle": "nc_daejeonyuseong",
+  "length": "10~30줄, 200~600자. 한 줄은 짧게 끊는다",
+  "rules": [
+   [
+    "머리말",
+    "이모지 + 질문·감탄 훅 한 줄. 예: '📢NC대전유성점이 팝업 성지라구?!', '이번 주말, 아이들과 어디 가지?'"
+   ],
+   [
+    "본문",
+    "무엇이 있는지 이모지 글머리(🎀🥨🦎🍬)로 하나씩, 줄마다 짧게"
+   ],
+   [
+    "정보 줄",
+    "'📅 9/11(금) ~ 9/13(일)', '📍 NC 대전유성점 6층 아동관'처럼 이모지 + 값 (콜론 없이)"
+   ],
+   [
+    "말투",
+    "친구에게 말하듯 '~라구?!', '~해요!', '놀러오세요!' 존댓말에 감탄 섞기"
+   ],
+   [
+    "마무리",
+    "방문 권유 한 줄('NC대전유성점에서 한번에 즐겨보세요! 🧡', '저장해두고 주말에 방문하기 📌')"
+   ],
+   [
+    "해시태그",
+    "있으면 마지막 줄에 #NC대전유성점 #대전팝업 #대전가볼만한곳 같은 지역 검색어"
+   ]
+  ],
+  "samples": [
+   {
+    "url": "https://www.instagram.com/nc_daejeonyuseong/p/DdFti03D7M0/",
+    "date": "2026-09-10",
+    "type": "post",
+    "likes": 34,
+    "topic": "아동관 체험 플리마켓",
+    "head": "이번 주말, 아이들과 어디 가지?"
+   },
+   {
+    "url": "https://www.instagram.com/nc_daejeonyuseong/p/De25nd-GdDR/",
+    "date": "2026-10-24",
+    "type": "post",
+    "likes": 37,
+    "topic": "가을 팝업 모음",
+    "head": "📢NC대전유성점이 팝업 성지라구?!"
+   },
+   {
+    "url": "https://www.instagram.com/nc_daejeonyuseong/p/Dgb831to_oW/",
+    "date": "2026-12-02",
+    "type": "post",
+    "likes": 27,
+    "topic": "겨울 작은 음악회",
+    "head": "🎄 따스한 겨울 밤, 작은 음악회 🎄"
+   },
+   {
+    "url": "https://www.instagram.com/nc_daejeonyuseong/p/DfB3veame8c/",
+    "date": "2026-10-28",
+    "type": "post",
+    "likes": 28,
+    "topic": "하리보 팝업",
+    "head": "🍬💛 달콤함이 가득한 하리보팝업 OPEN! 🧸✨"
+   },
+   {
+    "url": "https://www.instagram.com/nc_daejeonyuseong/p/DaR5WjpD6PI/",
+    "date": "2026-07-02",
+    "type": "post",
+    "likes": 15,
+    "topic": "교육장 대관 오픈",
+    "head": "📍 NC대전유성점 대형 교육장 대관 오픈!"
+   }
+  ],
+  "how": "이 계정이 직접 올린 글 중 경품형(쇼핑크루 모집) 제외, 주제가 겹치지 않게, 좋아요+리포스트×3 상위 5개"
+ }
+}

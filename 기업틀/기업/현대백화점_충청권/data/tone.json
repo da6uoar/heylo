@@ -1,0 +1,233 @@
+{
+ "커넥트현대 청주": {
+  "handle": "connect_hyundai_cheongju",
+  "length": "350~400자 (5개 중앙값 382자)",
+  "rules": [
+   [
+    "첫 줄",
+    "#POPUP, #NEW_OPEN, #POPUP #1주년처럼 영문 해시태그 머리말 한 줄로 시작해요."
+   ],
+   [
+    "제목",
+    "빈 줄 뒤에 행사 이름을 2~3줄로 쌓고, 끝 줄에 \"커넥트현대 청주🖤\"처럼 지점명을 붙여요."
+   ],
+   [
+    "소개",
+    "감성 한두 문장. \"~즐겨봐요☺️✨\", \"여러분을 기다립니다!♥️\", \"~만나보세요!\"처럼 권유형으로 끝내요."
+   ],
+   [
+    "정보",
+    "[Special Promotion] 같은 대괄호 소제목과 - 목록. 날짜는 \"기간 I 8.28.(금) – 9.6.(일)\"처럼 세로 막대로 구분하고, 매장이 여럿이면 📍매장명마다 블록을 나눠요."
+   ],
+   [
+    "마무리",
+    "항상 \"@connect_hyundai_cheongju / 팔로우하고 커넥트현대 청주 소식받아 가세요👀\" 두 줄로 끝내요."
+   ],
+   [
+    "해시태그",
+    "#커넥트현대청주 + 주제 1~2개 + #청주가볼만한곳 정도, 0~4개."
+   ],
+   [
+    "이모지",
+    "문장 끝에 1~2개(☺️✨, ♥️, 🖤, 👀), 정보 앞에는 📍."
+   ]
+  ],
+  "samples": [
+   {
+    "url": "https://www.instagram.com/connect_hyundai_cheongju/p/DazuS1gD8JL/",
+    "date": "2026-07-15",
+    "type": "post",
+    "likes": 647,
+    "topic": "스포츠·팬 이벤트",
+    "head": "#세광고 #축하합니다! / 세광고 청룡기 우승! 🎉"
+   },
+   {
+    "url": "https://www.instagram.com/connect_hyundai_cheongju/reel/DclIoDwPB1V/",
+    "date": "2026-08-28",
+    "type": "reel",
+    "likes": 103,
+    "topic": "캐릭터 IP 팝업",
+    "head": "#POPUP / 떡잎마을 주민 대축제"
+   },
+   {
+    "url": "https://www.instagram.com/connect_hyundai_cheongju/reel/DbsWoCePCyo/",
+    "date": "2026-08-06",
+    "type": "reel",
+    "likes": 83,
+    "topic": "신규 입점",
+    "head": "#NEW_OPEN / 새로워진 빵빵로드가"
+   },
+   {
+    "url": "https://www.instagram.com/connect_hyundai_cheongju/p/DZeawWyHaj5/",
+    "date": "2026-06-12",
+    "type": "post",
+    "likes": 224,
+    "topic": "식품 팝업",
+    "head": "#POPUP #1주년 / Coming Soon✨"
+   },
+   {
+    "url": "https://www.instagram.com/connect_hyundai_cheongju/reel/DaNGF1Tj_V6/",
+    "date": "2026-06-30",
+    "type": "reel",
+    "likes": 63,
+    "topic": "주간 행사 모음",
+    "head": "#POPUP #커넥트현대청주 / 실시간 팝업 현장 스케치"
+   }
+  ],
+  "how": "경품·참여형을 뺀 이 계정 게시물(2026.6~11) 중 반응(좋아요+공유×3)이 높은 순으로, 주제가 겹치지 않게 5개를 골랐어요. 협업 계정이 올린 글은 뺐어요."
+ },
+ "현대백화점 충청점": {
+  "handle": "thehyundai_chungcheong",
+  "length": "130~720자로 편차가 커요 (중앙값 459자). 안내 사항이 많으면 길어져요.",
+  "rules": [
+   [
+    "첫 줄",
+    "[POP-UP STUDIO] 같은 대괄호 머리말, 𝐆𝐎𝐃𝐈𝐕𝐀 𝐁𝐀𝐊𝐄𝐑𝐘처럼 장식 영문, 또는 😻·☕️ 이모지 하나로 시작해요."
+   ],
+   [
+    "제목",
+    "다음 줄에 행사·브랜드 이름. 예고는 \"D-3 나가노마켓\"처럼 숫자를 앞에 둬요."
+   ],
+   [
+    "소개",
+    "정중한 안내체. \"~팝업이 청주에 열립니다.\", \"~진행합니다.\", \"~만나보세요!\" 2~4줄. 가끔 \"충청점에 놀러가야 할 이유!\" 같은 한 줄 훅."
+   ],
+   [
+    "정보",
+    "\"📅기간 : 9/3(목)~30(수)\", \"📍장소 : 현대백화점 충청점 1F ○○\" 콜론형. 브랜드가 여럿이면 ①② 번호 + - 설명, 팝업 모음은 [행사명] 아래 📅·📍."
+   ],
+   [
+    "유의 사항",
+    "예약·입장 규칙은 · 로 시작하는 목록으로 빠짐없이 적어요."
+   ],
+   [
+    "마무리",
+    "정보 블록에서 끝나요. 팔로우 권유나 해시태그는 거의 없어요."
+   ],
+   [
+    "이모지",
+    "머리말과 📅·📍 위주, 본문 문장에는 적게."
+   ]
+  ],
+  "samples": [
+   {
+    "url": "https://www.instagram.com/thehyundai_chungcheong/p/De_chNzE0cB/",
+    "date": "2026-10-27",
+    "type": "post",
+    "likes": 1395,
+    "topic": "캐릭터 IP 팝업",
+    "head": "[POP-UP STUDIO] / D-3 나가노마켓"
+   },
+   {
+    "url": "https://www.instagram.com/thehyundai_chungcheong/p/DdDGhn_E5km/",
+    "date": "2026-09-09",
+    "type": "post",
+    "likes": 277,
+    "topic": "브랜드 프로모션",
+    "head": "𝐆𝐎𝐃𝐈𝐕𝐀 𝐁𝐀𝐊𝐄𝐑𝐘 / 어텀 신메뉴 출시🍂"
+   },
+   {
+    "url": "https://www.instagram.com/thehyundai_chungcheong/p/DaR_6qhEdrd/",
+    "date": "2026-07-02",
+    "type": "post",
+    "likes": 165,
+    "topic": "리빙·잡화 팝업",
+    "head": "😻 / 2026 청주 캣페스타"
+   },
+   {
+    "url": "https://www.instagram.com/thehyundai_chungcheong/p/Db-S1oMEX5Q/",
+    "date": "2026-08-13",
+    "type": "post",
+    "likes": 124,
+    "topic": "신규 입점",
+    "head": "☕️ / 나인블럭 카페 & 베이커리"
+   },
+   {
+    "url": "https://www.instagram.com/thehyundai_chungcheong/p/DaPrvejkaUS/",
+    "date": "2026-07-01",
+    "type": "post",
+    "likes": 118,
+    "topic": "팝업 모음",
+    "head": "𝓟𝓞𝓟-𝓤𝓟🎉 / ​"
+   }
+  ],
+  "how": "경품·참여형을 뺀 이 계정 게시물(2026.6~11) 중 반응(좋아요+공유×3)이 높은 순으로, 주제가 겹치지 않게 5개를 골랐어요. 협업 계정이 올린 글은 뺐어요."
+ },
+ "현대프리미엄아울렛 대전점": {
+  "handle": "hyundaioutlets_daejeon",
+  "length": "170~430자 (중앙값 214자). 짧고 말하듯이.",
+  "rules": [
+   [
+    "첫 줄",
+    "【행사명】 겹낫표 머리말로 시작해요. 5개 모두 같아요."
+   ],
+   [
+    "둘째 줄",
+    "감탄·질문 훅. \"⚾ 류현진이 대현아에 떴다?! 💗\", \"퇴근 후가 진짜 라이프 시작!\", \"빵 덕후라면 ~ 다들 아시죠?😉\""
+   ],
+   [
+    "소개",
+    "친근한 구어체 2~4문장. \"~있다구요!\", \"~놓치면 안되겠죠?\", \"~건 어떨까요? 💕\". 지점을 \"대현아\"라는 애칭으로 불러요."
+   ],
+   [
+    "정보",
+    "\"🗓️ 일시 :\", \"📍 장소 :\", \"📍 위치:\" 줄. 프로그램은 ①② 번호."
+   ],
+   [
+    "마무리",
+    "\"지금 대현아, 현대프리미엄아울렛 대전점에서 직접 확인해보세요!\"처럼 행동 권유 한 문장 + 해시태그."
+   ],
+   [
+    "해시태그",
+    "#대현아 #현대프리미엄아울렛대전점 + 주제 1~3개 (예: #대전가볼만한곳)."
+   ],
+   [
+    "이모지",
+    "문장마다 1개 정도로 많이 써요. 주의 문구는 * 나 ※ 로 시작."
+   ]
+  ],
+  "samples": [
+   {
+    "url": "https://www.instagram.com/hyundaioutlets_daejeon/reel/DdYmsBXzHEX/",
+    "date": "2026-09-17",
+    "type": "reel",
+    "likes": 159,
+    "topic": "팝업스토어",
+    "head": "【AfterWork LifeStyle 팝업스토어】 / AfterWork LifeStyle!"
+   },
+   {
+    "url": "https://www.instagram.com/hyundaioutlets_daejeon/reel/DaRh1qqTrHa/",
+    "date": "2026-07-02",
+    "type": "reel",
+    "likes": 84,
+    "topic": "고객 스냅·사연",
+    "head": "【대현아 6ive & Thanks 인터뷰 ④】 / ”평소엔 재잘재잘 귀여운데,"
+   },
+   {
+    "url": "https://www.instagram.com/hyundaioutlets_daejeon/p/De0h6JEk3uO/",
+    "date": "2026-10-23",
+    "type": "post",
+    "likes": 317,
+    "topic": "전시·공연",
+    "head": "【류현진&배지현 나눔플리마켓】 / ⚾ 류현진이 대현아에 떴다?! 💗"
+   },
+   {
+    "url": "https://www.instagram.com/hyundaioutlets_daejeon/reel/DbXnkSwRBKd/",
+    "date": "2026-07-29",
+    "type": "reel",
+    "likes": 63,
+    "topic": "맛집·F&B",
+    "head": "【빵돌이, 빵순이 모여라🥖】 / 빵 덕후라면 한 번쯤 들어봤을 청주에서 핫한 듀레 베이커리!"
+   },
+   {
+    "url": "https://www.instagram.com/hyundaioutlets_daejeon/reel/Ddc3blCTryb/",
+    "date": "2026-09-19",
+    "type": "reel",
+    "likes": 56,
+    "topic": "세일·특가",
+    "head": "【AfterWork LifeStyle 골프페어】 / 퇴근 후에도, 라운딩에서도."
+   }
+  ],
+  "how": "경품·참여형을 뺀 이 계정 게시물(2026.6~11) 중 반응(좋아요+공유×3)이 높은 순으로, 주제가 겹치지 않게 5개를 골랐어요. 협업 계정이 올린 글은 뺐어요."
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "period": [
+  "2025-12-03",
+  "2026-12-03"
+ ],
+ "dropped_out_of_period": 0,
+ "unlabeled": [],
+ "all": {
+  "posts": 17,
+  "reels": 0,
+  "cards": 17,
+  "giveaway": {
+   "count": 2,
+   "pct_of_posts": 12,
+   "pct_of_engagement": 29,
+   "in_top10": 2
+  },
+  "eng_median_excl_giveaway": 21,
+  "eng_mean_all": 30.8,
+  "eng_rate_pct": 0.57,
+  "plays_median": null,
+  "reel_share_median_excl_giveaway": null,
+  "reel_share_median_giveaway": null,
+  "reel_eng_median_excl_giveaway": null,
+  "reel_eng_median_giveaway": null,
+  "shares_per_1k_plays": null,
+  "card_reposts_avg": 2.2,
+  "topics_excl_giveaway": [
+   {
+    "topic": "팝업스토어",
+    "n": 8,
+    "median": 21.5
+   }
+  ],
+  "topic_mix": [
+   {
+    "topic": "팝업스토어",
+    "n": 8,
+    "share": "47%",
+    "median_eng": 21.5
+   },
+   {
+    "topic": "문화 공연",
+    "n": 2,
+    "share": "12%",
+    "median_eng": 30.5
+   },
+   {
+    "topic": "플리마켓·체험",
+    "n": 2,
+    "share": "12%",
+    "median_eng": 32.0
+   },
+   {
+    "topic": "쇼핑크루 모집",
+    "n": 2,
+    "share": "12%",
+    "median_eng": 76.0
+   },
+   {
+    "topic": "할인 행사",
+    "n": 2,
+    "share": "12%",
+    "median_eng": 16.0
+   },
+   {
+    "topic": "공간 대관",
+    "n": 1,
+    "share": "6%",
+    "median_eng": 17
+   }
+  ],
+  "segments": [
+   {
+    "seg": "캐릭터·굿즈 팬",
+    "n": 5
+   },
+   {
+    "seg": "자녀 동반 가족",
+    "n": 4
+   },
+   {
+    "seg": "문화·공연 관객",
+    "n": 2
+   },
+   {
+    "seg": "실속 쇼핑객",
+    "n": 2
+   },
+   {
+    "seg": "SNS 활동 고객",
+    "n": 2
+   },
+   {
+    "seg": "리빙·취미",
+    "n": 1
+   },
+   {
+    "seg": "지역 모임·클래스 운영자",
+    "n": 1
+   }
+  ],
+  "top_eng_excl_giveaway": [
+   {
+    "i": 7,
+    "code": "DdFti03D7M0",
+    "date": "2026-09-10",
+    "type": "post",
+    "eng": 44,
+    "plays": null,
+    "summary": "6층 아동관 체험 플리마켓, 팔찌·키캡 만들기·먹거리(9.11~9.13)"
+   },
+   {
+    "i": 5,
+    "code": "De25nd-GdDR",
+    "date": "2026-10-24",
+    "type": "post",
+    "eng": 40,
+    "plays": null,
+    "summary": "가을 팝업 모음: 말랑페스타·하리보·아오키 치이상점·디저트 팝업"
+   },
+   {
+    "i": 4,
+    "code": "De3WXK7mSWt",
+    "date": "2026-10-24",
+    "type": "post",
+    "eng": 38,
+    "plays": null,
+    "summary": "말랑페스타 미리보기(10.29~11.1, 1층 아트박스 옆)"
+   },
+   {
+    "i": 13,
+    "code": "DaR90X3DyDP",
+    "date": "2026-07-02",
+    "type": "post",
+    "eng": 33,
+    "plays": null,
+    "summary": "데이빗아트센터 컬처데이 여름밤 음악회(7.25, 1층)"
+   },
+   {
+    "i": 3,
+    "code": "DfB3veame8c",
+    "date": "2026-10-28",
+    "type": "post",
+    "eng": 30,
+    "plays": null,
+    "summary": "하리보 팝업, 한정 젤리·굿즈(10.28~11.10, 1층)"
+   }
+  ],
+  "top_eng_giveaway": [
+   {
+    "i": 12,
+    "code": "DbSJ7ZOD8Ce",
+    "date": "2026-07-27",
+    "type": "post",
+    "eng": 82,
+    "plays": null,
+    "summary": "쇼핑크루 1기 모집, 쇼핑지원금 30만원(모집 7.27~8.30, 15명)"
+   },
+   {
+    "i": 0,
+    "code": "DgcMBDUk56p",
+    "date": "2026-12-02",
+    "type": "post",
+    "eng": 70,
+    "plays": null,
+    "summary": "쇼핑크루 2기 모집, 쇼핑지원금 30만원·주차·커피 쿠폰(모집 12.2~12.28, 15명)"
+   }
+  ],
+  "top_shares_excl_giveaway": [],
+  "top_reposts_cards": [
+   {
+    "i": 4,
+    "code": "De3WXK7mSWt",
+    "date": "2026-10-24",
+    "type": "post",
+    "rp": 7,
+    "eng": 38,
+    "plays": null,
+    "summary": "말랑페스타 미리보기(10.29~11.1, 1층 아트박스 옆)"
+   },
+   {
+    "i": 5,
+    "code": "De25nd-GdDR",
+    "date": "2026-10-24",
+    "type": "post",
+    "rp": 6,
+    "eng": 40,
+    "plays": null,
+    "summary": "가을 팝업 모음: 말랑페스타·하리보·아오키 치이상점·디저트 팝업"
+   },
+   {
+    "i": 1,
+    "code": "Dgb831to_oW",
+    "date": "2026-12-02",
+    "type": "post",
+    "rp": 5,
+    "eng": 28,
+    "plays": null,
+    "summary": "데이빗아트센터 컬처데이 겨울 작은 음악회(12.12, 1층, 2회 공연)"
+   },
+   {
+    "i": 7,
+    "code": "DdFti03D7M0",
+    "date": "2026-09-10",
+    "type": "post",
+    "rp": 5,
+    "eng": 44,
+    "plays": null,
+    "summary": "6층 아동관 체험 플리마켓, 팔찌·키캡 만들기·먹거리(9.11~9.13)"
+   },
+   {
+    "i": 13,
+    "code": "DaR90X3DyDP",
+    "date": "2026-07-02",
+    "type": "post",
+    "rp": 3,
+    "eng": 33,
+    "plays": null,
+    "summary": "데이빗아트센터 컬처데이 여름밤 음악회(7.25, 1층)"
+   }
+  ],
+  "low_eng_excl_giveaway": [
+   {
+    "i": 16,
+    "code": "DR_BdB1Dyko",
+    "date": "2025-12-08",
+    "type": "post",
+    "eng": 12,
+    "plays": null,
+    "summary": "모던하우스 크리스마스 윈터팝업, 최대 50~30% 할인(12.10~12.16, 1층)"
+   },
+   {
+    "i": 6,
+    "code": "Ddax_Vej41L",
+    "date": "2026-09-18",
+    "type": "post",
+    "eng": 16,
+    "plays": null,
+    "summary": "고양이 캐릭터 굿즈 팝업, 키링 만들기 체험·구매 금액별 사은품(9.23~10.6, 10층)"
+   },
+   {
+    "i": 8,
+    "code": "DdDfh4GjxCe",
+    "date": "2026-09-09",
+    "type": "post",
+    "eng": 16,
+    "plays": null,
+    "summary": "빈티지 명품 고객 초대전(샤넬·루이비통 등)"
+   }
+  ]
+ },
+ "accounts": {
+  "NC대전유성점": {
+   "posts": 17,
+   "reels": 0,
+   "cards": 17,
+   "giveaway": {
+    "count": 2,
+    "pct_of_posts": 12,
+    "pct_of_engagement": 29,
+    "in_top10": 2
+   },
+   "eng_median_excl_giveaway": 21,
+   "eng_mean_all": 30.8,
+   "eng_rate_pct": 0.57,
+   "plays_median": null,
+   "reel_share_median_excl_giveaway": null,
+   "reel_share_median_giveaway": null,
+   "reel_eng_median_excl_giveaway": null,
+   "reel_eng_median_giveaway": null,
+   "shares_per_1k_plays": null,
+   "card_reposts_avg": 2.2,
+   "topics_excl_giveaway": [
+    {
+     "topic": "팝업스토어",
+     "n": 8,
+     "median": 21.5
+    }
+   ],
+   "topic_mix": [
+    {
+     "topic": "팝업스토어",
+     "n": 8,
+     "share": "47%",
+     "median_eng": 21.5
+    },
+    {
+     "topic": "문화 공연",
+     "n": 2,
+     "share": "12%",
+     "median_eng": 30.5
+    },
+    {
+     "topic": "플리마켓·체험",
+     "n": 2,
+     "share": "12%",
+     "median_eng": 32.0
+    },
+    {
+     "topic": "쇼핑크루 모집",
+     "n": 2,
+     "share": "12%",
+     "median_eng": 76.0
+    },
+    {
+     "topic": "할인 행사",
+     "n": 2,
+     "share": "12%",
+     "median_eng": 16.0
+    },
+    {
+     "topic": "공간 대관",
+     "n": 1,
+     "share": "6%",
+     "median_eng": 17
+    }
+   ],
+   "segments": [
+    {
+     "seg": "캐릭터·굿즈 팬",
+     "n": 5
+    },
+    {
+     "seg": "자녀 동반 가족",
+     "n": 4
+    },
+    {
+     "seg": "문화·공연 관객",
+     "n": 2
+    },
+    {
+     "seg": "실속 쇼핑객",
+     "n": 2
+    },
+    {
+     "seg": "SNS 활동 고객",
+     "n": 2
+    },
+    {
+     "seg": "리빙·취미",
+     "n": 1
+    },
+    {
+     "seg": "지역 모임·클래스 운영자",
+     "n": 1
+    }
+   ],
+   "top_eng_excl_giveaway": [
+    {
+     "i": 7,
+     "code": "DdFti03D7M0",
+     "date": "2026-09-10",
+     "type": "post",
+     "eng": 44,
+     "plays": null,
+     "summary": "6층 아동관 체험 플리마켓, 팔찌·키캡 만들기·먹거리(9.11~9.13)"
+    },
+    {
+     "i": 5,
+     "code": "De25nd-GdDR",
+     "date": "2026-10-24",
+     "type": "post",
+     "eng": 40,
+     "plays": null,
+     "summary": "가을 팝업 모음: 말랑페스타·하리보·아오키 치이상점·디저트 팝업"
+    },
+    {
+     "i": 4,
+     "code": "De3WXK7mSWt",
+     "date": "2026-10-24",
+     "type": "post",
+     "eng": 38,
+     "plays": null,
+     "summary": "말랑페스타 미리보기(10.29~11.1, 1층 아트박스 옆)"
+    },
+    {
+     "i": 13,
+     "code": "DaR90X3DyDP",
+     "date": "2026-07-02",
+     "type": "post",
+     "eng": 33,
+     "plays": null,
+     "summary": "데이빗아트센터 컬처데이 여름밤 음악회(7.25, 1층)"
+    },
+    {
+     "i": 3,
+     "code": "DfB3veame8c",
+     "date": "2026-10-28",
+     "type": "post",
+     "eng": 30,
+     "plays": null,
+     "summary": "하리보 팝업, 한정 젤리·굿즈(10.28~11.10, 1층)"
+    }
+   ],
+   "top_eng_giveaway": [
+    {
+     "i": 12,
+     "code": "DbSJ7ZOD8Ce",
+     "date": "2026-07-27",
+     "type": "post",
+     "eng": 82,
+     "plays": null,
+     "summary": "쇼핑크루 1기 모집, 쇼핑지원금 30만원(모집 7.27~8.30, 15명)"
+    },
+    {
+     "i": 0,
+     "code": "DgcMBDUk56p",
+     "date": "2026-12-02",
+     "type": "post",
+     "eng": 70,
+     "plays": null,
+     "summary": "쇼핑크루 2기 모집, 쇼핑지원금 30만원·주차·커피 쿠폰(모집 12.2~12.28, 15명)"
+    }
+   ],
+   "top_shares_excl_giveaway": [],
+   "top_reposts_cards": [
+    {
+     "i": 4,
+     "code": "De3WXK7mSWt",
+     "date": "2026-10-24",
+     "type": "post",
+     "rp": 7,
+     "eng": 38,
+     "plays": null,
+     "summary": "말랑페스타 미리보기(10.29~11.1, 1층 아트박스 옆)"
+    },
+    {
+     "i": 5,
+     "code": "De25nd-GdDR",
+     "date": "2026-10-24",
+     "type": "post",
+     "rp": 6,
+     "eng": 40,
+     "plays": null,
+     "summary": "가을 팝업 모음: 말랑페스타·하리보·아오키 치이상점·디저트 팝업"
+    },
+    {
+     "i": 1,
+     "code": "Dgb831to_oW",
+     "date": "2026-12-02",
+     "type": "post",
+     "rp": 5,
+     "eng": 28,
+     "plays": null,
+     "summary": "데이빗아트센터 컬처데이 겨울 작은 음악회(12.12, 1층, 2회 공연)"
+    },
+    {
+     "i": 7,
+     "code": "DdFti03D7M0",
+     "date": "2026-09-10",
+     "type": "post",
+     "rp": 5,
+     "eng": 44,
+     "plays": null,
+     "summary": "6층 아동관 체험 플리마켓, 팔찌·키캡 만들기·먹거리(9.11~9.13)"
+    },
+    {
+     "i": 13,
+     "code": "DaR90X3DyDP",
+     "date": "2026-07-02",
+     "type": "post",
+     "rp": 3,
+     "eng": 33,
+     "plays": null,
+     "summary": "데이빗아트센터 컬처데이 여름밤 음악회(7.25, 1층)"
+    }
+   ],
+   "low_eng_excl_giveaway": [
+    {
+     "i": 16,
+     "code": "DR_BdB1Dyko",
+     "date": "2025-12-08",
+     "type": "post",
+     "eng": 12,
+     "plays": null,
+     "summary": "모던하우스 크리스마스 윈터팝업, 최대 50~30% 할인(12.10~12.16, 1층)"
+    },
+    {
+     "i": 6,
+     "code": "Ddax_Vej41L",
+     "date": "2026-09-18",
+     "type": "post",
+     "eng": 16,
+     "plays": null,
+     "summary": "고양이 캐릭터 굿즈 팝업, 키링 만들기 체험·구매 금액별 사은품(9.23~10.6, 10층)"
+    },
+    {
+     "i": 8,
+     "code": "DdDfh4GjxCe",
+     "date": "2026-09-09",
+     "type": "post",
+     "eng": 16,
+     "plays": null,
+     "summary": "빈티지 명품 고객 초대전(샤넬·루이비통 등)"
+    }
+   ]
+  }
+ },
+ "note": "i 는 build 후 페이지의 게시물 번호. insights.json 의 ex 에는 i 또는 code 를 쓴다. 숫자는 이 파일에 있는 것만 인용."
+}
