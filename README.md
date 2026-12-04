@@ -36,6 +36,16 @@ HEYLO (Hyundai Engine for Your LOcal content)는 로컬 콘텐츠 주제 한 줄
 - 처음 보는 회사(NC백화점 유성점)도 게시물 17개 중 17개를 분류해 분석 페이지와 틀을 만들었어요. (직접 셈)
 - 틀로 만든 콘텐츠를 실제로 올려 조회·방문이 늘었는지는 아직 재지 않았어요.
 
+## 디자인 수정 요청을 스킬로 남긴 것
+
+피그마·캡컷 시안을 원본과 똑같이 맞추려고 고쳐 달라고 거듭 요청한 내용을 Claude Code 스킬로 정리했어요. 다음 작업부터 같은 실수를 반복하지 않게 하려는 거예요. 스킬 파일은 숨김 폴더(`.claude/skills/`)에 있어요.
+
+| 스킬 | 담은 내용 |
+|---|---|
+| [sns-series-match](https://github.com/da6uoar/heylo/blob/main/.claude/skills/sns-series-match/SKILL.md) | 원본 캡처를 재고 → 그려 보고 → 겹쳐 보고 → 고치기. 글꼴·자간·굵기는 눈대중 말고 글자마다 재기, 말풍선은 한 모서리만 뾰족, 회전·손그림 장식은 빈칸 말고 직접 그리기, 새 글자가 길면 말풍선·띠가 같이 늘어나기, 미리보기·캡컷·피그마 그리기 규칙을 같이 고치기 |
+| [capcut-draft](https://github.com/da6uoar/heylo/blob/main/.claude/skills/capcut-draft/SKILL.md) | 캡컷 프로젝트가 "비정상적인 경로"로 안 열렸던 원인(빈 파일)과, 코드로 초안을 만들 때 지킬 것·점검 순서 |
+| [sns-make](https://github.com/da6uoar/heylo/blob/main/.claude/skills/sns-make/SKILL.md) · [sns-company](https://github.com/da6uoar/heylo/blob/main/.claude/skills/sns-company/SKILL.md) | 주제 한 줄로 콘텐츠 만들기 · 회사 바꿔 분석 페이지 만들기 |
+
 ## 폴더
 
 | 폴더 | 하는 일 |
