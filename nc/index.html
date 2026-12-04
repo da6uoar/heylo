@@ -545,7 +545,7 @@ async function mkGo(){const box=document.getElementById('mkbox'),msg=document.ge
     const ta=document.getElementById('capTxt');if(ta&&r.caption){ta.value=r.caption;ta.hidden=false;const cc=document.getElementById('capCopy');if(cc)cc.hidden=false;const cm=document.getElementById('capMsg');if(cm)cm.textContent='방금 만든 내용의 게시글 문구예요. 고친 뒤 복사해 쓰세요. ○○는 확인해서 채워야 하는 자리예요.'}}
   catch(e){msg.textContent=e.message}finally{clearInterval(iv);const b=document.getElementById('mkGo'),i=document.getElementById('mkTopic');if(b)b.disabled=false;if(i)i.disabled=false}}
 let FIG=null,FIGSP=null,FIGR=null;
-async function figGo(fb){const sp=S.find(x=>x.id===fb.dataset.fig),box=document.getElementById('ccbox'),sel=document.getElementById('ccJob');let txt=JSON.stringify(sp.figma),what='원본 예시',r={};
+async function figGo(fb){if(!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){ccPop();return}const sp=S.find(x=>x.id===fb.dataset.fig),box=document.getElementById('ccbox'),sel=document.getElementById('ccJob');let txt=JSON.stringify(sp.figma),what='원본 예시',r={};
   if(await helperOn()){fb.disabled=true;try{r=await api('/api/figma',{series:sp.id,job:sel?sel.value:''});if(r.figma){txt=r.figma;what=r.topic}}catch(e){toast(e.message);fb.disabled=false;return}fb.disabled=false}
   let fig;try{fig=JSON.parse(txt)}catch(e){fig=sp.figma}FIG=txt;FIGSP=sp;figDraw(sp,fig,what,r);pvShow()}
 function figFrame(F,W){const s=W/F.w;const L=(F.layers||[]).map(l=>{const st=`left:${l.x||0}px;top:${l.y||0}px;${l.w?`width:${l.w}px;`:''}${l.h?`height:${l.h}px;`:''}${l.opacity!=null?`opacity:${l.opacity};`:''}`;
@@ -567,7 +567,7 @@ async function figBg(i,b){const m=document.getElementById('pvMsg');const all=[..
   b.textContent='사진 만드는 중…';m.textContent=`조사한 공식 내용과 원본 틀 분위기에 맞춰 사진을 만드는 중… (사진 한 장에 20~60초)`;
   try{const r=await api('/api/figphoto',{series:FIGSP.id,job:FIGR.job,frame:i});let fig;try{fig=JSON.parse(r.figma)}catch(e){fig=FIGSP.figma}FIG=r.figma;figDraw(FIGSP,fig,r.topic,r,(r.note||'')+' 피그마 코드 복사에 사진도 같이 들어가요.')}
   catch(e){m.textContent=e.message;all.forEach(x=>x.disabled=false);b.textContent='배경 넣기'}}
-function figCopy(){const txt=FIG,m=document.getElementById('pvMsg');Promise.resolve().then(()=>navigator.clipboard.writeText(txt)).then(()=>{m.textContent='복사했어요. 피그마 플러그인 창에 붙여 넣으세요.';toast('피그마 코드 복사됨')}).catch(()=>{const ta=document.createElement('textarea');ta.value=txt;ta.className='figta';ta.readOnly=true;m.appendChild(ta);ta.select();m.firstChild.textContent='복사가 막혀 있어요 · 선택된 코드를 Cmd+C로 복사하세요'})}
+function figCopy(){if(!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){ccPop();return}const txt=FIG,m=document.getElementById('pvMsg');Promise.resolve().then(()=>navigator.clipboard.writeText(txt)).then(()=>{m.textContent='복사했어요. 피그마 플러그인 창에 붙여 넣으세요.';toast('피그마 코드 복사됨')}).catch(()=>{const ta=document.createElement('textarea');ta.value=txt;ta.className='figta';ta.readOnly=true;m.appendChild(ta);ta.select();m.firstChild.textContent='복사가 막혀 있어요 · 선택된 코드를 Cmd+C로 복사하세요'})}
 function capSection(s){const T=(CFG.tone||{})[s.store];if(!T)return '';
   return `<div class="capbox" id="capbox" data-id="${esc(s.id)}"><h4>게시글 문구</h4>
   <div>${esc(s.store)} 계정(@${esc(T.handle||'')})의 대표 게시글 5개를 분석한 톤으로 이 시리즈의 인스타 본문을 써요. ${s.cc?'위에서 고른 작업 내용(없으면 원본 예시)':'가장 최근 작업 내용(없으면 원본 예시)'}을 바탕으로 쓰고, 확인되지 않은 날짜·가격은 ○○로 비워 둬요.</div>
@@ -642,7 +642,7 @@ document.getElementById('dlg').addEventListener('click',e=>{
   const fb=e.target.closest('.figbtn[data-fig]');if(fb){figGo(fb);return}
   if(e.target.closest('#ccGo')){ccGo();return}
   if(e.target.closest('#capGo')){capGo();return}
-  if(e.target.closest('#capCopy')){const t=document.getElementById('capTxt').value;Promise.resolve().then(()=>navigator.clipboard.writeText(t)).then(()=>toast('문구 복사됨')).catch(()=>{const ta=document.getElementById('capTxt');ta.select();toast('Cmd+C로 복사하세요')});return}
+  if(e.target.closest('#capCopy')){if(!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){ccPop();return}const t=document.getElementById('capTxt').value;Promise.resolve().then(()=>navigator.clipboard.writeText(t)).then(()=>toast('문구 복사됨')).catch(()=>{const ta=document.getElementById('capTxt');ta.select();toast('Cmd+C로 복사하세요')});return}
   const cp=e.target.closest('[data-copy]');if(cp){const t=cp.dataset.copy;Promise.resolve().then(()=>navigator.clipboard.writeText(t)).then(()=>toast('복사됨')).catch(()=>toast(t));return}
   const sw=e.target.closest('.sw');if(sw){const h=sw.dataset.hex;Promise.resolve().then(()=>navigator.clipboard.writeText(h)).then(()=>toast(h+' 복사됨')).catch(()=>toast(h))}
 });
@@ -664,7 +664,7 @@ Promise.resolve([window.__C,window.__S,window.__T,window.__I]).then(([c,ss,t,ii]
 </style>
 <div id="ccPop" hidden role="dialog" aria-modal="true" aria-labelledby="ccPopT"><div class="bx">
 <h3 id="ccPopT">클로드 코드가 연결되어야 사용할 수 있습니다.</h3>
-<p>이 버튼은 만든 사람의 컴퓨터에서 Claude Code와 도우미를 켜 두었을 때만 동작해요. 웹판에서는 분석 결과, 시리즈 해부, '피그마로 복사'(원본 예시)를 볼 수 있어요.</p>
+<p>이 버튼은 만든 사람의 컴퓨터에서 Claude Code와 도우미를 켜 두었을 때만 동작해요. 웹판에서는 분석 결과와 시리즈 해부만 볼 수 있어요.</p>
 <button type="button" id="ccPopOk">확인</button></div></div>
 <script>
 function ccPop(){var p=document.getElementById('ccPop');p.hidden=false;document.getElementById('ccPopOk').focus()}

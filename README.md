@@ -7,7 +7,7 @@ HEYLO (Hyundai Engine for Your LOcal content)는 로컬 콘텐츠 주제 한 줄
 - 시연 영상: https://da6uoar.github.io/heylo/demo.mp4
 - 설계도: https://da6uoar.github.io/heylo/설계도.html
 
-> 웹판에서는 분석 결과, 시리즈 해부, '피그마로 복사'(원본 예시)를 볼 수 있어요. 만들기·캡컷으로 보내기·회사 바꾸기처럼 Claude Code가 필요한 버튼은 "클로드 코드가 연결되어야 사용할 수 있습니다." 팝업이 떠요.
+> 웹판에서는 분석 결과와 시리즈 해부만 볼 수 있어요. 만들기·피그마로 복사·캡컷으로 보내기·회사 바꾸기처럼 Claude Code가 필요한 버튼은 "클로드 코드가 연결되어야 사용할 수 있습니다." 팝업이 떠요.
 
 ## 문제
 
